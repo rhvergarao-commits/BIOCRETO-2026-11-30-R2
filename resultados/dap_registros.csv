@@ -1,0 +1,41 @@
+N,fila_excel,descripcion,cantidad,distancia_registrada_m,tiempo_registrado_s,clasificacion,tiempo_TU_s,tiempo_TA_s,distancia_DU_m,distancia_DA_m
+1,20,Recepcion de materias primas,1,12,30,O,30,30,12,12
+2,21,Inspeccion de materias primas,1,2,60,I,60,60,2,2
+3,22,Descarga de materias primas,1,23,60,O,60,60,23,23
+4,23,Almacenamiento de materias,1,2,60,A,60,60,2,2
+5,24,Orden al operador de mixer para la carga,1,0,5,O,5,5,0,0
+6,25,Estacionamiento de mixer en zona de carga,1,25,15,T,15,15,25,25
+7,26,Orden al operador de cargador frontal para el inicio,1,0,5,O,5,5,0,0
+8,27,Carga de agregados con el cucharon del cargador,7,18,120,O,840,120,126,18
+9,28,Traslado del cargador a zona de cargado,7,18,120,T,840,120,126,18
+10,29,Vaciado del contenido del cucharon hacia la tolva,7,0,240,O,1680,240,0,0
+11,30,Encendido de revolucion de cuba de mixer,1,5,3,O,3,3,5,5
+12,31,Vaciado de agua y aditivo a cuba de mixer,1,8,150,O,150,150,8,8
+13,32,Traslado de agregados a la cuba del mixer,1,5,300,T,300,300,5,5
+14,33,Control de peso de las materias primas,1,8,60,I,60,60,8,8
+15,34,Apertura de compuerta de los silos,1,0,3,O,3,3,0,0
+16,35,Descarga del cemento,1,0,100,O,100,100,0,0
+17,36,Cierre de compuerta de los silos,1,0,3,O,3,3,0,0
+18,37,Regulacion de la mezcla con agua,1,0,60,O,60,60,0,0
+19,38,Traslado del ayudante de planta a oficina,1,16,20,T,20,20,16,16
+20,39,Entrega de guia,1,0,2,O,2,2,0,0
+21,40,Retorno hacia produccion,1,14,20,T,20,20,14,14
+22,41,Entrega de guia al operador de mixer,1,0,2,O,2,2,0,0
+23,42,Traslado del personal de calidad con herramientas,1,21,30,T,30,30,21,21
+24,43,Vaciado de concreto a carretilla,1,1,5,O,5,5,1,1
+25,44,"Verificacion de asentamiento, ensayo slump",1,1,60,I,60,60,1,1
+26,45,Retorno del personal de calidad al laboratorio,1,21,30,T,30,30,21,21
+27,46,Colocacion del precinto de seguridad al mixer,1,2,10,O,10,10,2,2
+28,47,Senales al operador para iniciar su recorrido,1,0,5,O,5,5,0,0
+29,48,Traslado a obra,1,,1200,T,1200,1200,,
+30,49,Estacionamiento en el lugar del vaciado,1,10,60,T,60,60,10,10
+31,50,Recepcion de carga por el encargado de obra,1,2,20,O,20,20,2,2
+32,51,Retiro del precinto de seguridad,1,1,5,O,5,5,1,1
+33,52,Vaciado de concreto a carretilla,1,1,5,O,5,5,1,1
+34,53,"Verificacion de asentamiento, ensayo slump",1,1,60,I,60,60,1,1
+35,54,Orden de descarga,1,4,5,O,5,5,4,4
+36,55,Descarga del producto,1,6,300,O,300,300,6,6
+37,56,Limpieza de chute en obra,1,8,20,O,20,20,8,8
+38,57,Retorno a planta,1,,1200,T,1200,1200,,
+39,58,Estacionamiento del mixer en zona de lavado,1,18,20,T,20,20,18,18
+40,59,Lavado de cuba,1,8,900,O,900,900,8,8

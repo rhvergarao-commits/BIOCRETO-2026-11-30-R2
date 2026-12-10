@@ -1,0 +1,15 @@
+actividad,actual,propuesto_C2b,economia,variacion_pct
+Operación,24,24,0,0.0
+Transporte,11,11,0,0.0
+Inspección,4,4,0,0.0
+Demora,0,0,0,
+Almacenamiento,1,1,0,0.0
+Total de registros,40,40,0,0.0
+Distancias disponibles D-U (m),477,259.8,217.2,-45.5
+Distancias disponibles D-A (m),261,189,72,-27.6
+Suma de duraciones T-U (s),8253,7623.5,629.5,-7.6
+Suma de duraciones T-A (s),5373,5226.5,146.5,-2.7
+Distancia D-U dentro de planta (m),444,226.8,217.2,-48.9
+Distancia D-A dentro de planta (m),228,156,72,-31.6
+Tiempo T-U dentro de planta (s),5378,4748.5,629.5,-11.7
+Tiempo T-A dentro de planta (s),2498,2351.5,146.5,-5.9

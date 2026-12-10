@@ -1,0 +1,252 @@
+{
+ "dap": {
+  "n_registros": 40,
+  "suma_cantidades": 58,
+  "suma_distancias_sin_ponderar_m": 261,
+  "suma_distancias_ponderadas_8_9_m": 477,
+  "suma_tiempos_TA_s": 5373,
+  "suma_tiempos_TU_s": 8253,
+  "tareas_8_10_TU_s": 3360,
+  "tareas_8_10_TA_s": 480,
+  "reg_1_28_TU_s": 4458,
+  "reg_1_28_TA_s": 1578,
+  "reg_1_28_DA_m": 202,
+  "reg_1_28_DU_m": 418,
+  "reg_29_38_m_conocidos": 33,
+  "reg_29_38_s": 2875,
+  "reg_29_38_distancias_no_registradas": 2,
+  "reg_39_40_m": 26,
+  "reg_39_40_s": 920,
+  "recuento_clases": {
+   "O": 24,
+   "I": 4,
+   "A": 1,
+   "T": 11
+  },
+  "por_clase": {
+   "O": {
+    "n": 24,
+    "TU_s": 4218,
+    "TA_s": 2058,
+    "DU_m": 207,
+    "DA_m": 99
+   },
+   "T": {
+    "n": 11,
+    "TU_s": 3735,
+    "TA_s": 3015,
+    "DU_m": 256,
+    "DA_m": 148
+   },
+   "I": {
+    "n": 4,
+    "TU_s": 240,
+    "TA_s": 240,
+    "DU_m": 12,
+    "DA_m": 12
+   },
+   "A": {
+    "n": 1,
+    "TU_s": 60,
+    "TA_s": 60,
+    "DU_m": 2,
+    "DA_m": 2
+   },
+   "D": {
+    "n": 0,
+    "TU_s": 0,
+    "TA_s": 0,
+    "DU_m": 0,
+    "DA_m": 0
+   }
+  },
+  "proporcion_operaciones_registradas": 0.6
+ },
+ "matriz": {
+  "recuento_M0": {
+   "A": 3,
+   "U": 15,
+   "I": 2,
+   "E": 2,
+   "O": 4,
+   "X": 2
+  },
+  "recuento_MR": {
+   "A": 3,
+   "U": 16,
+   "E": 4,
+   "O": 4,
+   "X": 1
+  },
+  "TCR_M0": {
+   "1": 20,
+   "2": 25,
+   "3": 25,
+   "4": 18,
+   "5": 20,
+   "6": 16,
+   "7": 19,
+   "8": 17
+  },
+  "TCR_MR": {
+   "1": 21,
+   "2": 25,
+   "3": 26,
+   "4": 18,
+   "5": 21,
+   "6": 16,
+   "7": 22,
+   "8": 17
+  }
+ },
+ "reticula": {
+  "lado": 2.5,
+  "celdas": 1302,
+  "area_poligono_ur2": 8134.614310772351,
+  "area_celdas_ur2": 8137.5,
+  "objetivos": {
+   "1": 261,
+   "2": 91,
+   "3": 104,
+   "4": 65,
+   "5": 117,
+   "6": 91,
+   "7": 495,
+   "8": 78
+  }
+ },
+ "celdas_distintas_entre_configuraciones": {
+  "P0-C1a": 1133,
+  "P0-C1b": 1112,
+  "P0-C2a": 1108,
+  "P0-C2b": 1154,
+  "P0-C3a": 525,
+  "P0-C3b": 525,
+  "C1a-C1b": 896,
+  "C1a-C2a": 680,
+  "C1a-C2b": 1054,
+  "C1a-C3a": 985,
+  "C1a-C3b": 985,
+  "C1b-C2a": 971,
+  "C1b-C2b": 638,
+  "C1b-C3a": 1182,
+  "C1b-C3b": 1182,
+  "C2a-C2b": 899,
+  "C2a-C3a": 1218,
+  "C2a-C3b": 1218,
+  "C2b-C3a": 1255,
+  "C2b-C3b": 1255,
+  "C3a-C3b": 0
+ },
+ "restricciones": {
+  "P0": {
+   "H1_dentro_contorno": true,
+   "H2_asignacion_completa_sin_solape": true,
+   "H3_areas_contiguas": true,
+   "H4_area7_contiene_acceso": true,
+   "H5_area7_sirve_a_1_y_3": true,
+   "H6_carga_2_3_contigua": true,
+   "H7_rutas_vehiculares_conectadas": true,
+   "H8_evacuacion_8_a_acceso_sin_cruzar_produccion": true,
+   "H9_rutas_peatonales_y_evacuacion_conectadas": true,
+   "factible": true
+  },
+  "C1a": {
+   "H1_dentro_contorno": true,
+   "H2_asignacion_completa_sin_solape": true,
+   "H3_areas_contiguas": true,
+   "H4_area7_contiene_acceso": true,
+   "H5_area7_sirve_a_1_y_3": true,
+   "H6_carga_2_3_contigua": true,
+   "H7_rutas_vehiculares_conectadas": true,
+   "H8_evacuacion_8_a_acceso_sin_cruzar_produccion": true,
+   "H9_rutas_peatonales_y_evacuacion_conectadas": true,
+   "factible": true
+  },
+  "C1b": {
+   "H1_dentro_contorno": true,
+   "H2_asignacion_completa_sin_solape": true,
+   "H3_areas_contiguas": true,
+   "H4_area7_contiene_acceso": false,
+   "H5_area7_sirve_a_1_y_3": true,
+   "H6_carga_2_3_contigua": true,
+   "H7_rutas_vehiculares_conectadas": false,
+   "H8_evacuacion_8_a_acceso_sin_cruzar_produccion": false,
+   "H9_rutas_peatonales_y_evacuacion_conectadas": false,
+   "factible": false
+  },
+  "C2a": {
+   "H1_dentro_contorno": true,
+   "H2_asignacion_completa_sin_solape": true,
+   "H3_areas_contiguas": true,
+   "H4_area7_contiene_acceso": true,
+   "H5_area7_sirve_a_1_y_3": true,
+   "H6_carga_2_3_contigua": true,
+   "H7_rutas_vehiculares_conectadas": true,
+   "H8_evacuacion_8_a_acceso_sin_cruzar_produccion": true,
+   "H9_rutas_peatonales_y_evacuacion_conectadas": true,
+   "factible": true
+  },
+  "C2b": {
+   "H1_dentro_contorno": true,
+   "H2_asignacion_completa_sin_solape": true,
+   "H3_areas_contiguas": true,
+   "H4_area7_contiene_acceso": true,
+   "H5_area7_sirve_a_1_y_3": true,
+   "H6_carga_2_3_contigua": true,
+   "H7_rutas_vehiculares_conectadas": true,
+   "H8_evacuacion_8_a_acceso_sin_cruzar_produccion": true,
+   "H9_rutas_peatonales_y_evacuacion_conectadas": true,
+   "factible": true
+  },
+  "C3a": {
+   "H1_dentro_contorno": true,
+   "H2_asignacion_completa_sin_solape": true,
+   "H3_areas_contiguas": true,
+   "H4_area7_contiene_acceso": true,
+   "H5_area7_sirve_a_1_y_3": true,
+   "H6_carga_2_3_contigua": true,
+   "H7_rutas_vehiculares_conectadas": true,
+   "H8_evacuacion_8_a_acceso_sin_cruzar_produccion": true,
+   "H9_rutas_peatonales_y_evacuacion_conectadas": true,
+   "factible": true
+  },
+  "C3b": {
+   "H1_dentro_contorno": true,
+   "H2_asignacion_completa_sin_solape": true,
+   "H3_areas_contiguas": true,
+   "H4_area7_contiene_acceso": true,
+   "H5_area7_sirve_a_1_y_3": true,
+   "H6_carga_2_3_contigua": true,
+   "H7_rutas_vehiculares_conectadas": true,
+   "H8_evacuacion_8_a_acceso_sin_cruzar_produccion": true,
+   "H9_rutas_peatonales_y_evacuacion_conectadas": true,
+   "factible": true
+  }
+ },
+ "seleccion_orden": [
+  "C2b",
+  "C3a",
+  "C3b",
+  "C2a",
+  "C1a"
+ ],
+ "verificacion_manual_idl_P0": {
+  "sumT": 22,
+  "sumTX": 4,
+  "Ifo": 18.181818181818183,
+  "sumR": 34,
+  "sumRX": 5,
+  "Ifs_orig": 14.705882352941176,
+  "Ifs_norm": 33.78378378378378,
+  "IDL_norm": 0.2598280098280098,
+  "coincide_con_programa": true
+ },
+ "tiempo_ejecucion_s": 195.44775080680847,
+ "versiones": {
+  "python": "3.12.14",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2"
+ }
+}

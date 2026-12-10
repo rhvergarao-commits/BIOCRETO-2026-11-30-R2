@@ -1,0 +1,131 @@
+{
+ "enumeracion": {
+  "ordenes": 5040,
+  "ordenes_factibles": 3522,
+  "distribuciones_distintas": 2148,
+  "IDL_max": 0.9864864864864864,
+  "IDL_mediana": 0.8083538083538083,
+  "ordenes_que_dan_el_max": 22,
+  "orden_C2a": "2-3-1-4-5-8-6",
+  "orden_C2b": "3-2-1-4-5-8-6",
+  "C2b_es_max": false,
+  "rango_C2b": 82,
+  "distribuciones_X0_A3": 160,
+  "ANC_ordenes_factibles": 24,
+  "ANC_distintas": 22,
+  "ANC_IDL_max": 0.578009828009828,
+  "C3_es_max_ANC": false
+ },
+ "pareto": {
+  "n_union": 5372,
+  "principal": {
+   "objetivos": [
+    "IDL_norm",
+    "LD_veh_DU",
+    "LD_ped",
+    "d_8_acceso"
+   ],
+   "n_frente": 115,
+   "dominada_por": {
+    "P0": 273,
+    "C1a": 38,
+    "C2a": 21,
+    "C2b": 5,
+    "C3": 2
+   }
+  },
+  "frente": {
+   "objetivos": [
+    "IDL_norm",
+    "LDF_DU",
+    "LD_ped",
+    "d_8_acceso"
+   ],
+   "n_frente": 118,
+   "dominada_por": {
+    "P0": 336,
+    "C1a": 156,
+    "C2a": 16,
+    "C2b": 29,
+    "C3": 4
+   }
+  },
+  "IDL_LDveh": {
+   "objetivos": [
+    "IDL_norm",
+    "LD_veh_DU"
+   ],
+   "n_frente": 12,
+   "dominada_por": {
+    "P0": 3293,
+    "C1a": 73,
+    "C2a": 594,
+    "C2b": 5,
+    "C3": 3023
+   }
+  },
+  "C2e": {
+   "orden": "4-2-5-3-6-8-1",
+   "familia": "ENUM_RES",
+   "huella": "2612f5d27458",
+   "IDL_norm": 0.966216216216216,
+   "Ifo": 100.0,
+   "Ifs_norm": 93.24324324324324,
+   "A_cumplidas": 3.0,
+   "X_presentes": 0.0,
+   "LD_veh_DU": 463.492424049175,
+   "LDF_DU": 95.46693311223912,
+   "LD_ped": 97.17514421272202,
+   "L7_ped": 0.0,
+   "evac_rutas_que_cruzan_7": 0.0,
+   "d_8_acceso": 100.9619407771256
+  }
+ },
+ "tamano": [
+  {
+   "familia": "AZAR_ANC",
+   "generadas": 1000,
+   "construidas": 1000,
+   "factibles": 1000,
+   "factibles_distintas": 1000,
+   "X0": 0,
+   "A3": 0
+  },
+  {
+   "familia": "AZAR_RES",
+   "generadas": 3000,
+   "construidas": 2170,
+   "factibles": 1756,
+   "factibles_distintas": 1756,
+   "X0": 124,
+   "A3": 511
+  },
+  {
+   "familia": "ENUM_ANC",
+   "generadas": 24,
+   "construidas": 24,
+   "factibles": 24,
+   "factibles_distintas": 22,
+   "X0": 2,
+   "A3": 0
+  },
+  {
+   "familia": "ENUM_RES",
+   "generadas": 5040,
+   "construidas": 3722,
+   "factibles": 3522,
+   "factibles_distintas": 2148,
+   "X0": 232,
+   "A3": 1375
+  },
+  {
+   "familia": "MUES_BLK",
+   "generadas": 3000,
+   "construidas": 2979,
+   "factibles": 474,
+   "factibles_distintas": 446,
+   "X0": 17,
+   "A3": 187
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+bloque,comprobacion,valor_documentado,valor_recalculado,coincide
+A,T-U total,8253,8253,si
+A,T-A total,5373,5373,si
+A,D-U total,477,477,si
+A,D-A total,261,261,si
+A,8-10 T-U,3360,3360,si
+A,8-10 T-A,480,480,si
+A,1-28 T-U,4458,4458,si
+A,1-28 T-A,1578,1578,si
+A,1-28 D-A,202,202,si
+A,1-28 D-U,418,418,si
+A,29-38 s,2875,2875,si
+A,29-38 m,33,33,si
+A,39-40 s,920,920,si
+A,39-40 m,26,26,si
+A,suma cantidades,58,58,si
+A,8 transportes internos T-U s,1275,1275,si
+A,8 transportes internos T-A s,555,555,si
+A,8 transportes internos D-U m,246,246,si
+A,8 transportes internos D-A m,138,138,si
+A,"clase O (n, T-U, T-A, D-U, D-A)","(24, 4218, 2058, 207, 99)","(24, 4218, 2058, 207, 99)",si
+A,"clase T (n, T-U, T-A, D-U, D-A)","(11, 3735, 3015, 256, 148)","(11, 3735, 3015, 256, 148)",si
+A,"clase I (n, T-U, T-A, D-U, D-A)","(4, 240, 240, 12, 12)","(4, 240, 240, 12, 12)",si
+A,"clase A (n, T-U, T-A, D-U, D-A)","(1, 60, 60, 2, 2)","(1, 60, 60, 2, 2)",si
+A,"clase D (n, T-U, T-A, D-U, D-A)","(0, 0, 0, 0, 0)","(0, 0, 0, 0, 0)",si
+A,minutos 8253/5373/4458/1578 s,"(137.55, 89.55, 74.3, 26.3)","(137.55, 89.55, 74.3, 26.3)",si
+B,pares distintos,28,28,si
+B,simetria de M0 (pares asimetricos),0,0,si
+B,"recuento A,E,I,O,U,X","{'A': 3, 'E': 2, 'I': 2, 'O': 4, 'U': 15, 'X': 2}","{'A': 3, 'E': 2, 'I': 2, 'O': 4, 'U': 15, 'X': 2}",si
+B,M0 del JSON coincide con la matriz de la tabla,0,0,si
+B,TCR (Tabla 3),"{1: 20, 2: 25, 3: 25, 4: 18, 5: 20, 6: 16, 7: 19, 8: 17}","{1: 20, 2: 25, 3: 25, 4: 18, 5: 20, 6: 16, 7: 19, 8: 17}",si
+B,Tabla 8 C1a,"[2, 3, 1, 7, 4, 5, 8, 6]","[2, 3, 1, 7, 4, 5, 8, 6]",si
+B,Tabla 8 C1b,"[3, 2, 1, 4, 7, 5, 8, 6]","[3, 2, 1, 4, 7, 5, 8, 6]",si
+B,Tabla 8 C2a,"[2, 3, 1, 4, 5, 8, 6]","[2, 3, 1, 4, 5, 8, 6]",si
+B,Tabla 8 C2b,"[3, 2, 1, 4, 5, 8, 6]","[3, 2, 1, 4, 5, 8, 6]",si
+B,Tabla 8 C3,"[4, 5, 8, 6]","[4, 5, 8, 6]",si
+B,registro CORELAP C1a: orden,"[2, 3, 1, 7, 4, 5, 8, 6]","[2, 3, 1, 7, 4, 5, 8, 6]",si
+B,registro CORELAP C1b: orden,"[3, 2, 1, 4, 7, 5, 8, 6]","[3, 2, 1, 4, 7, 5, 8, 6]",si
+B,registro CORELAP C2a: orden,"[2, 3, 1, 4, 5, 8, 6]","[2, 3, 1, 4, 5, 8, 6]",si
+B,registro CORELAP C2b: orden,"[3, 2, 1, 4, 5, 8, 6]","[3, 2, 1, 4, 5, 8, 6]",si
+C,contorno normalizado = transformacion del nativo (dif. maxima),0.0,4.691974837101043e-06,si
+C,area del poligono (u.r.^2),8134.61,8134.61,si
+C,altura maxima (u.r.),151.98,151.98,si
+C,celdas de 2.5 u.r. dentro del contorno (ray casting propio),1302,1302,si
+C,mismas celdas que el modelo,True,True,si
+C,celdas por area (mayor residuo),"{1: 261, 2: 91, 3: 104, 4: 65, 5: 117, 6: 91, 7: 495, 8: 78}","{1: 261, 2: 91, 3: 104, 4: 65, 5: 117, 6: 91, 7: 495, 8: 78}",si
+D,P0: matriz de aristas compartidas = exportada,True,True,si
+D,C1a: matriz de aristas compartidas = exportada,True,True,si
+D,C1b: matriz de aristas compartidas = exportada,True,True,si
+D,C2a: matriz de aristas compartidas = exportada,True,True,si
+D,C2b: matriz de aristas compartidas = exportada,True,True,si
+D,C3a: matriz de aristas compartidas = exportada,True,True,si
+D,C3b: matriz de aristas compartidas = exportada,True,True,si
+D,Tabla B4 P0: lista de pares adyacentes,"[(1, 4), (1, 7), (2, 3), (2, 7), (3, 6), (3, 7), (3, 8), (4, 5), (4, 7), (5, 7), (6, 8), (7, 8)]","[(1, 4), (1, 7), (2, 3), (2, 7), (3, 6), (3, 7), (3, 8), (4, 5), (4, 7), (5, 7), (6, 8), (7, 8)]",si
+D,Tabla B4 P0: numero de pares y letras M0,"(12, ['U', 'I', 'A', 'E', 'O', 'I', 'U', 'O', 'U', 'X', 'U', 'X'])","(12, ['U', 'I', 'A', 'E', 'O', 'I', 'U', 'O', 'U', 'X', 'U', 'X'])",si
+D,Tabla B4 C1a: lista de pares adyacentes,"[(1, 2), (1, 3), (1, 7), (2, 3), (3, 7), (4, 5), (4, 7), (4, 8), (5, 7), (5, 8), (6, 7), (6, 8), (7, 8)]","[(1, 2), (1, 3), (1, 7), (2, 3), (3, 7), (4, 5), (4, 7), (4, 8), (5, 7), (5, 8), (6, 7), (6, 8), (7, 8)]",si
+D,Tabla B4 C1a: numero de pares y letras M0,"(13, ['A', 'U', 'I', 'A', 'I', 'O', 'U', 'U', 'X', 'A', 'U', 'U', 'X'])","(13, ['A', 'U', 'I', 'A', 'I', 'O', 'U', 'U', 'X', 'A', 'U', 'U', 'X'])",si
+D,Tabla B4 C1b (no factible): lista de pares adyacentes,"[(1, 2), (1, 3), (1, 4), (1, 7), (2, 3), (3, 4), (3, 7), (4, 7), (5, 6), (5, 7), (5, 8), (6, 7), (6, 8), (7, 8)]","[(1, 2), (1, 3), (1, 4), (1, 7), (2, 3), (3, 4), (3, 7), (4, 7), (5, 6), (5, 7), (5, 8), (6, 7), (6, 8), (7, 8)]",si
+D,Tabla B4 C1b (no factible): numero de pares y letras M0,"(14, ['A', 'U', 'U', 'I', 'A', 'E', 'I', 'U', 'O', 'X', 'A', 'U', 'U', 'X'])","(14, ['A', 'U', 'U', 'I', 'A', 'E', 'I', 'U', 'O', 'X', 'A', 'U', 'U', 'X'])",si
+D,Tabla B4 C2a: lista de pares adyacentes,"[(1, 2), (1, 3), (1, 5), (1, 7), (1, 8), (2, 3), (3, 4), (3, 5), (3, 6), (3, 7), (4, 5), (4, 6), (4, 7), (5, 7), (5, 8), (6, 7), (7, 8)]","[(1, 2), (1, 3), (1, 5), (1, 7), (1, 8), (2, 3), (3, 4), (3, 5), (3, 6), (3, 7), (4, 5), (4, 6), (4, 7), (5, 7), (5, 8), (6, 7), (7, 8)]",si
+D,Tabla B4 C2a: numero de pares y letras M0,"(17, ['A', 'U', 'U', 'I', 'U', 'A', 'E', 'O', 'O', 'I', 'O', 'U', 'U', 'X', 'A', 'U', 'X'])","(17, ['A', 'U', 'U', 'I', 'U', 'A', 'E', 'O', 'O', 'I', 'O', 'U', 'U', 'X', 'A', 'U', 'X'])",si
+D,Tabla B4 C2b: lista de pares adyacentes,"[(1, 2), (1, 3), (1, 5), (1, 7), (1, 8), (2, 3), (2, 7), (3, 4), (3, 7), (4, 5), (4, 7), (5, 6), (5, 8), (6, 7), (6, 8)]","[(1, 2), (1, 3), (1, 5), (1, 7), (1, 8), (2, 3), (2, 7), (3, 4), (3, 7), (4, 5), (4, 7), (5, 6), (5, 8), (6, 7), (6, 8)]",si
+D,Tabla B4 C2b: numero de pares y letras M0,"(15, ['A', 'U', 'U', 'I', 'U', 'A', 'E', 'E', 'I', 'O', 'U', 'O', 'A', 'U', 'U'])","(15, ['A', 'U', 'U', 'I', 'U', 'A', 'E', 'E', 'I', 'O', 'U', 'O', 'A', 'U', 'U'])",si
+D,Tabla B4 C3: lista de pares adyacentes,"[(1, 7), (2, 3), (2, 7), (3, 4), (3, 5), (3, 6), (3, 7), (4, 5), (5, 6), (5, 8), (6, 7), (6, 8), (7, 8)]","[(1, 7), (2, 3), (2, 7), (3, 4), (3, 5), (3, 6), (3, 7), (4, 5), (5, 6), (5, 8), (6, 7), (6, 8), (7, 8)]",si
+D,Tabla B4 C3: numero de pares y letras M0,"(13, ['I', 'A', 'E', 'E', 'O', 'O', 'I', 'O', 'O', 'A', 'U', 'U', 'X'])","(13, ['I', 'A', 'E', 'E', 'O', 'O', 'I', 'O', 'O', 'A', 'U', 'U', 'X'])",si
+E,P0 base: Ifo,18.181818,18.181818,si
+E,P0 base: Ifs_orig,14.705882,14.705882,si
+E,P0 base: Ifs_norm,33.783784,33.783784,si
+E,P0 base: IDL_orig,0.164439,0.164439,si
+E,P0 base: IDL_norm,0.259828,0.259828,si
+E,P0 base: A_cumplidas,1.0,1.0,si
+E,P0 base: X_presentes,2.0,2.0,si
+E,C1a base: Ifo,81.818182,81.818182,si
+E,C1a base: Ifs_orig,52.941176,52.941176,si
+E,C1a base: Ifs_norm,51.351351,51.351351,si
+E,C1a base: IDL_orig,0.673797,0.673797,si
+E,C1a base: IDL_norm,0.665848,0.665848,si
+E,C1a base: A_cumplidas,3.0,3.0,si
+E,C1a base: X_presentes,2.0,2.0,si
+E,C1b base: Ifo,90.909091,90.909091,si
+E,C1b base: Ifs_orig,67.647059,67.647059,si
+E,C1b base: Ifs_norm,58.108108,58.108108,si
+E,C1b base: IDL_orig,0.792781,0.792781,si
+E,C1b base: IDL_norm,0.745086,0.745086,si
+E,C1b base: A_cumplidas,3.0,3.0,si
+E,C1b base: X_presentes,2.0,2.0,si
+E,C2a base: Ifo,95.454545,95.454545,si
+E,C2a base: Ifs_orig,79.411765,79.411765,si
+E,C2a base: Ifs_norm,63.513514,63.513514,si
+E,C2a base: IDL_orig,0.874332,0.874332,si
+E,C2a base: IDL_norm,0.79484,0.79484,si
+E,C2a base: A_cumplidas,3.0,3.0,si
+E,C2a base: X_presentes,2.0,2.0,si
+E,C2b base: Ifo,90.909091,90.909091,si
+E,C2b base: Ifs_orig,147.058824,147.058824,si
+E,C2b base: Ifs_norm,94.594595,94.594595,si
+E,C2b base: IDL_orig,1.18984,1.18984,si
+E,C2b base: IDL_norm,0.927518,0.927518,si
+E,C2b base: A_cumplidas,3.0,3.0,si
+E,C2b base: X_presentes,0.0,0.0,si
+E,C3a base: Ifo,31.818182,31.818182,si
+E,C3a base: Ifs_orig,100.0,100.0,si
+E,C3a base: Ifs_norm,72.972973,72.972973,si
+E,C3a base: IDL_orig,0.659091,0.659091,si
+E,C3a base: IDL_norm,0.523956,0.523956,si
+E,C3a base: A_cumplidas,2.0,2.0,si
+E,C3a base: X_presentes,1.0,1.0,si
+E,C3b base: Ifo,31.818182,31.818182,si
+E,C3b base: Ifs_orig,100.0,100.0,si
+E,C3b base: Ifs_norm,72.972973,72.972973,si
+E,C3b base: IDL_orig,0.659091,0.659091,si
+E,C3b base: IDL_norm,0.523956,0.523956,si
+E,C3b base: A_cumplidas,2.0,2.0,si
+E,C3b base: X_presentes,1.0,1.0,si
+E,rango de Ifs original con M0 y PG10 (%),"(-58.8, 158.8)","(-58.8, 158.8)",si
+E,"sensibilidad de evaluacion: 1260 filas recalculadas, diferencia maxima",0.0,5.000000000143778e-07,si
+E,"Tabla 11 C1a: escenarios con IDL* > P0, dif. minima y mediana","(180, 0.138, 0.326)","(180, np.float64(0.138), np.float64(0.326))",si
+E,"Tabla 11 C2a: escenarios con IDL* > P0, dif. minima y mediana","(180, 0.191, 0.403)","(180, np.float64(0.191), np.float64(0.403))",si
+E,"Tabla 11 C2b: escenarios con IDL* > P0, dif. minima y mediana","(180, 0.337, 0.562)","(180, np.float64(0.337), np.float64(0.562))",si
+E,"Tabla 11 C3a: escenarios con IDL* > P0, dif. minima y mediana","(180, 0.045, 0.191)","(180, np.float64(0.045), np.float64(0.191))",si
+E,ganadores por IDL* en 180 escenarios,"{'C2b': 176, 'C2a': 4}","{'C2b': 176, 'C2a': 4}",si
+E,"C2b: % de escenarios con IDL original fuera de [0,1]",70.0,70.0,si
+E,"P0: % de escenarios con IDL original fuera de [0,1]",14.4,14.4,si
+E,seccion 3.5: IDL* de C2b con alpha=0.25,0.937,0.937,si
+E,seccion 3.5: IDL* de C2b con alpha=0.75,0.918,0.918,si
+E,seccion 3.5: IDL* de P0 con alpha=0.25,0.299,0.299,si
+E,seccion 3.5: IDL* de P0 con alpha=0.75,0.221,0.221,si
+E,seccion 3.5: IDL* de C3a con alpha=0.25,0.627,0.627,si
+E,seccion 3.5: IDL* de C3a con alpha=0.75,0.421,0.421,si
+E,seccion 3.5: IDL* de C3 con TM-TU / TM-TA,"(0.528, 0.739)","(0.528, 0.739)",si
+E,seccion 3.5: rango de IDL* de C2b variando un factor,"(0.873, 0.957)","(0.873, 0.957)",si
+F,celda de acceso,1298,1298,si
+F,P0: puntos de transferencia,"{'1': 302, '2': 195, '3': 524, '4': 1026, '5': 1172, '6': 678, '7': 702, '8': 1081, 'acceso': 1298}","{'1': 302, '2': 195, '3': 524, '4': 1026, '5': 1172, '6': 678, '7': 702, '8': 1081, 'acceso': 1298}",si
+F,P0: d_acceso_3,63.8909,63.8909,si
+F,P0: d_cargador_1_2,67.0711,67.0711,si
+F,P0: LD_veh_DU,1130.6676,1130.6676,si
+F,P0: LD_veh_DA,325.8148,325.8148,si
+F,P0: LD_ped,365.1346,365.1346,si
+F,P0: L7_ped,61.2132,61.2132,si
+F,P0: cruces_ped,4.0,4.0,si
+F,P0: evac_rutas_que_cruzan_7,2.0,2.0,si
+F,P0: d_8_acceso,31.8198,31.8198,si
+F,P0: rutas_conectadas,12.0,12.0,si
+F,C1a: puntos de transferencia,"{'1': 439, '2': 649, '3': 904, '4': 791, '5': 735, '6': 59, '7': 1017, '8': 312, 'acceso': 1298}","{'1': 439, '2': 649, '3': 904, '4': 791, '5': 735, '6': 59, '7': 1017, '8': 312, 'acceso': 1298}",si
+F,C1a: d_acceso_3,32.5,32.5,si
+F,C1a: d_cargador_1_2,21.6421,21.6421,si
+F,C1a: LD_veh_DU,400.4899,400.4899,si
+F,C1a: LD_veh_DA,140.7843,140.7843,si
+F,C1a: LD_ped,151.8198,151.8198,si
+F,C1a: L7_ped,18.0178,18.0178,si
+F,C1a: cruces_ped,4.0,4.0,si
+F,C1a: evac_rutas_que_cruzan_7,1.0,1.0,si
+F,C1a: d_8_acceso,75.533,75.533,si
+F,C1a: rutas_conectadas,12.0,12.0,si
+F,C1b: puntos de transferencia,"{'1': 1102, '2': 1054, '3': 649, '4': 245, '5': 633, '6': 939, '7': 387, '8': 411, 'acceso': 1298}","{'1': 1102, '2': 1054, '3': 649, '4': 245, '5': 633, '6': 939, '7': 387, '8': 411, 'acceso': 1298}",si
+F,C1b: d_acceso_3,sin ruta,sin ruta,si
+F,C1b: d_cargador_1_2,16.0355,16.0355,si
+F,C1b: LD_veh_DU,sin ruta,sin ruta,si
+F,C1b: LD_veh_DA,sin ruta,sin ruta,si
+F,C1b: LD_ped,130.7843,130.7843,si
+F,C1b: L7_ped,35.0,35.0,si
+F,C1b: cruces_ped,2.0,2.0,si
+F,C1b: evac_rutas_que_cruzan_7,2.0,2.0,si
+F,C1b: d_8_acceso,sin ruta,sin ruta,si
+F,C1b: rutas_conectadas,9.0,9.0,si
+F,C2a: puntos de transferencia,"{'1': 338, '2': 649, '3': 904, '4': 1221, '5': 1140, '6': 793, '7': 480, '8': 927, 'acceso': 1298}","{'1': 338, '2': 649, '3': 904, '4': 1221, '5': 1140, '6': 793, '7': 480, '8': 927, 'acceso': 1298}",si
+F,C2a: d_acceso_3,122.6041,122.6041,si
+F,C2a: d_cargador_1_2,21.2132,21.2132,si
+F,C2a: LD_veh_DU,664.7971,664.7971,si
+F,C2a: LD_veh_DA,410.2386,410.2386,si
+F,C2a: LD_ped,110.3553,110.3553,si
+F,C2a: L7_ped,0.0,0.0,si
+F,C2a: cruces_ped,0.0,0.0,si
+F,C2a: evac_rutas_que_cruzan_7,0.0,0.0,si
+F,C2a: d_8_acceso,70.9619,70.9619,si
+F,C2a: rutas_conectadas,12.0,12.0,si
+F,C2b: puntos de transferencia,"{'1': 968, '2': 1054, '3': 649, '4': 244, '5': 256, '6': 71, '7': 635, '8': 777, 'acceso': 1298}","{'1': 968, '2': 1054, '3': 649, '4': 244, '5': 256, '6': 71, '7': 635, '8': 777, 'acceso': 1298}",si
+F,C2b: d_acceso_3,60.1777,60.1777,si
+F,C2b: d_cargador_1_2,22.0711,22.0711,si
+F,C2b: LD_veh_DU,489.528,489.528,si
+F,C2b: LD_veh_DA,224.6751,224.6751,si
+F,C2b: LD_ped,135.533,135.533,si
+F,C2b: L7_ped,0.0,0.0,si
+F,C2b: cruces_ped,0.0,0.0,si
+F,C2b: evac_rutas_que_cruzan_7,0.0,0.0,si
+F,C2b: d_8_acceso,127.6041,127.6041,si
+F,C2b: rutas_conectadas,12.0,12.0,si
+F,C3a: puntos de transferencia,"{'1': 302, '2': 195, '3': 524, '4': 624, '5': 994, '6': 802, '7': 761, '8': 1218, 'acceso': 1298}","{'1': 302, '2': 195, '3': 524, '4': 624, '5': 994, '6': 802, '7': 761, '8': 1218, 'acceso': 1298}",si
+F,C3a: d_acceso_3,107.4264,107.4264,si
+F,C3a: d_cargador_1_2,67.0711,67.0711,si
+F,C3a: LD_veh_DU,1261.2742,1261.2742,si
+F,C3a: LD_veh_DA,456.4214,456.4214,si
+F,C3a: LD_ped,112.8553,112.8553,si
+F,C3a: L7_ped,0.0,0.0,si
+F,C3a: cruces_ped,0.0,0.0,si
+F,C3a: evac_rutas_que_cruzan_7,0.0,0.0,si
+F,C3a: d_8_acceso,15.6066,15.6066,si
+F,C3a: rutas_conectadas,12.0,12.0,si
+F,C3b: puntos de transferencia,"{'1': 302, '2': 195, '3': 524, '4': 624, '5': 994, '6': 802, '7': 761, '8': 1218, 'acceso': 1298}","{'1': 302, '2': 195, '3': 524, '4': 624, '5': 994, '6': 802, '7': 761, '8': 1218, 'acceso': 1298}",si
+F,C3b: d_acceso_3,107.4264,107.4264,si
+F,C3b: d_cargador_1_2,67.0711,67.0711,si
+F,C3b: LD_veh_DU,1261.2742,1261.2742,si
+F,C3b: LD_veh_DA,456.4214,456.4214,si
+F,C3b: LD_ped,112.8553,112.8553,si
+F,C3b: L7_ped,0.0,0.0,si
+F,C3b: cruces_ped,0.0,0.0,si
+F,C3b: evac_rutas_que_cruzan_7,0.0,0.0,si
+F,C3b: d_8_acceso,15.6066,15.6066,si
+F,C3b: rutas_conectadas,12.0,12.0,si
+F,"Tabla 10 C1a: cambio % de LDveh D-U, LDveh D-A y LDped","(-64.6, -56.8, -58.4)","(-64.6, -56.8, -58.4)",si
+F,"Tabla 10 C2a: cambio % de LDveh D-U, LDveh D-A y LDped","(-41.2, 25.9, -69.8)","(-41.2, 25.9, -69.8)",si
+F,"Tabla 10 C2b: cambio % de LDveh D-U, LDveh D-A y LDped","(-56.7, -31.0, -62.9)","(-56.7, -31.0, -62.9)",si
+F,"Tabla 10 C3a: cambio % de LDveh D-U, LDveh D-A y LDped","(11.6, 40.1, -69.1)","(11.6, 40.1, -69.1)",si
+G,P0: restricciones H2-H9,"{'H2': True, 'H3': True, 'H4': True, 'H5': True, 'H6': True, 'H7': True, 'H8': True, 'H9': True}","{'H2': True, 'H3': True, 'H4': True, 'H5': True, 'H6': True, 'H7': True, 'H8': True, 'H9': True}",si
+G,P0: factible,True,True,si
+G,C1a: restricciones H2-H9,"{'H2': True, 'H3': True, 'H4': True, 'H5': True, 'H6': True, 'H7': True, 'H8': True, 'H9': True}","{'H2': True, 'H3': True, 'H4': True, 'H5': True, 'H6': True, 'H7': True, 'H8': True, 'H9': True}",si
+G,C1a: factible,True,True,si
+G,C1b: restricciones H2-H9,"{'H2': True, 'H3': True, 'H4': False, 'H5': True, 'H6': True, 'H7': False, 'H8': False, 'H9': False}","{'H2': True, 'H3': True, 'H4': False, 'H5': True, 'H6': True, 'H7': False, 'H8': False, 'H9': False}",si
+G,C1b: factible,False,False,si
+G,C2a: restricciones H2-H9,"{'H2': True, 'H3': True, 'H4': True, 'H5': True, 'H6': True, 'H7': True, 'H8': True, 'H9': True}","{'H2': True, 'H3': True, 'H4': True, 'H5': True, 'H6': True, 'H7': True, 'H8': True, 'H9': True}",si
+G,C2a: factible,True,True,si
+G,C2b: restricciones H2-H9,"{'H2': True, 'H3': True, 'H4': True, 'H5': True, 'H6': True, 'H7': True, 'H8': True, 'H9': True}","{'H2': True, 'H3': True, 'H4': True, 'H5': True, 'H6': True, 'H7': True, 'H8': True, 'H9': True}",si
+G,C2b: factible,True,True,si
+G,C3a: restricciones H2-H9,"{'H2': True, 'H3': True, 'H4': True, 'H5': True, 'H6': True, 'H7': True, 'H8': True, 'H9': True}","{'H2': True, 'H3': True, 'H4': True, 'H5': True, 'H6': True, 'H7': True, 'H8': True, 'H9': True}",si
+G,C3a: factible,True,True,si
+G,C3b: restricciones H2-H9,"{'H2': True, 'H3': True, 'H4': True, 'H5': True, 'H6': True, 'H7': True, 'H8': True, 'H9': True}","{'H2': True, 'H3': True, 'H4': True, 'H5': True, 'H6': True, 'H7': True, 'H8': True, 'H9': True}",si
+G,C3b: factible,True,True,si
+G,celdas que cambian de area C1a vs P0,1133,1133,si
+G,celdas que cambian de area C2a vs P0,1108,1108,si
+G,celdas que cambian de area C2b vs P0,1154,1154,si
+G,celdas que cambian de area C3a vs P0,525,525,si
+G,C3a = C3b,0,0,si
+H,reconstrucciones,28,28,si
+H,"Tabla 11 C1a: factibles, dIDL* min, mediana, X media, X=0, dLDveh %, dLDped %","(10, 0.088, 0.474, 1.2, 0, -66.3, -44.9)","(10, np.float64(0.088), np.float64(0.474), np.float64(1.2), 0, np.float64(-66.3), np.float64(-44.9))",si
+H,"Tabla 11 C2a: factibles, dIDL* min, mediana, X media, X=0, dLDveh %, dLDped %","(28, 0.1, 0.527, 1.61, 3, -58.3, -67.6)","(28, np.float64(0.1), np.float64(0.527), np.float64(1.61), 3, np.float64(-58.3), np.float64(-67.6))",si
+H,"Tabla 11 C2b: factibles, dIDL* min, mediana, X media, X=0, dLDveh %, dLDped %","(28, 0.1, 0.534, 1.46, 2, -60.3, -67.6)","(28, np.float64(0.1), np.float64(0.534), np.float64(1.46), 2, np.float64(-60.3), np.float64(-67.6))",si
+H,"Tabla 11 C3a: factibles, dIDL* min, mediana, X media, X=0, dLDveh %, dLDped %","(28, 0.147, 0.26, 1.21, 0, 11.2, -70.5)","(28, np.float64(0.147), np.float64(0.26), np.float64(1.21), 0, np.float64(11.2), np.float64(-70.5))",si
+H,C1b factible en,8,8,si
+H,mediana de L7 peatonal en P0,83.18,83.18,si
+H,C2b con X=0: lado de celda y participaciones,"[(2.5, 'G-base')]","[(2.5, 'G-base')]",si

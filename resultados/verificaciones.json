@@ -1,0 +1,68 @@
+[
+ {
+  "codigo": "V1",
+  "comprobacion": "Trazabilidad de conteos e intensidades temporales del DAP",
+  "resultado": "cumple",
+  "evidencia": "TM-TU y TM-TA = tiempos de los transportes 6, 9, 13, 19, 21, 23, 26 y 39. El registro 29 aporta un movimiento interno inferido al par 3–7, sin duración propia; F-DU 1–2 = 2 × 7 = 14 movimientos; 22 movimientos en F-DU"
+ },
+ {
+  "codigo": "V2",
+  "comprobacion": "28 pares, simetría y diagonal sin autorrelaciones (M0 y MR)",
+  "resultado": "cumple",
+  "evidencia": "Recuento M0: A = 3, E = 2, I = 2, O = 4, U = 15, X = 2"
+ },
+ {
+  "codigo": "V3",
+  "comprobacion": "T-U y T-A sin doble multiplicación; eje de distancia independiente",
+  "resultado": "cumple",
+  "evidencia": "Par 1–2: 840 s en TM-TU (7 × 120 s, una sola multiplicación) y 120 s en TM-TA; F-DU y F-DA solo difieren en el par 1–2 (14 y 2 movimientos) y se combinan con ambos escenarios temporales"
+ },
+ {
+  "codigo": "V4",
+  "comprobacion": "TCR, desempates, trazabilidad y diferencias reales entre alternativas",
+  "resultado": "cumple",
+  "evidencia": "TCR 2 = TCR 3 = 25; C1a inicia en 2 y C1b en 3; C3a = C3b (0 celdas distintas, se informan como una); resto de pares con 525 a 1255 celdas distintas"
+ },
+ {
+  "codigo": "V5",
+  "comprobacion": "Contorno, no solapamiento, totales, contigüidad y rutas según el modelo",
+  "resultado": "cumple",
+  "evidencia": "Recomprobación independiente de celdas: P0, C1a, C2a, C2b, C3a y C3b factibles; C1b no factible"
+ },
+ {
+  "codigo": "V6",
+  "comprobacion": "Adyacencia calculada solo con la geometría y con la misma regla en todas las configuraciones",
+  "resultado": "cumple",
+  "evidencia": "La matriz X de P0 es idéntica con M0 y MR; se deriva de aristas compartidas (>= 1 arista)"
+ },
+ {
+  "codigo": "V7",
+  "comprobacion": "Fórmulas IDL, escalas, signos y denominadores; comprobación manual de P0",
+  "resultado": "cumple",
+  "evidencia": "Ifo = 4/22; Ifs = 5/34; Ifs* = 25/74; IDL* = 0.2598; IDL original > 1 detectado en C2b (1.190) sin recorte"
+ },
+ {
+  "codigo": "V8",
+  "comprobacion": "Igualdad de parámetros no sometidos a cambio y mismo ámbito en todas las configuraciones",
+  "resultado": "cumple",
+  "evidencia": "Misma retícula (1302 celdas), mismos objetivos de celdas, misma evaluación base"
+ },
+ {
+  "codigo": "V9",
+  "comprobacion": "Recalculo de L7 y de sumas del DAP exportadas",
+  "resultado": "cumple",
+  "evidencia": "L7 recalculado desde las celdas de 5 configuraciones (tol. 0.00000051 mov·u.r.). Verificados 16 totales y subtotales del DAP por registro (tol. 0.0000001 m o s)."
+ },
+ {
+  "codigo": "V10",
+  "comprobacion": "Citas numeradas por primera aparición y todas las referencias citadas",
+  "resultado": "cumple",
+  "evidencia": "Orden de primera aparición [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]; 21 referencias en la lista"
+ },
+ {
+  "codigo": "V11",
+  "comprobacion": "Contrastes de sensibilidad desde salidas numéricas",
+  "resultado": "cumple",
+  "evidencia": "Comparadas frecuencias, mínimo y primer puesto de C2b sobre 32 768 filas A (tol. 0.0000001 o una fila para rangos). Comprobadas 28 reconstrucciones de frente y 16 perturbaciones locales de P0."
+ }
+]

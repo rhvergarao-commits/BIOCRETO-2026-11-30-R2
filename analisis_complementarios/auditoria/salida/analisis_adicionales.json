@@ -1,0 +1,352 @@
+{
+ "sens_construccion_extremos": {
+  "C1a": {
+   "dIDL_pos": 10,
+   "LDveh_min": -68.1,
+   "LDveh_max": -64.6,
+   "L7_max": 79.46,
+   "L7_cero": 0,
+   "cruces_max": 4,
+   "evac_cruzan7_max": 1,
+   "evac_cero": 0,
+   "A_min": 3,
+   "n": 10
+  },
+  "C2a": {
+   "dIDL_pos": 28,
+   "LDveh_min": -68.4,
+   "LDveh_max": -24.5,
+   "L7_max": 8.49,
+   "L7_cero": 26,
+   "cruces_max": 2,
+   "evac_cruzan7_max": 2,
+   "evac_cero": 24,
+   "A_min": 2,
+   "n": 28
+  },
+  "C2b": {
+   "dIDL_pos": 28,
+   "LDveh_min": -68.9,
+   "LDveh_max": -24.5,
+   "L7_max": 8.49,
+   "L7_cero": 26,
+   "cruces_max": 2,
+   "evac_cruzan7_max": 2,
+   "evac_cero": 24,
+   "A_min": 2,
+   "n": 28
+  },
+  "C3a": {
+   "dIDL_pos": 28,
+   "LDveh_min": 8.0,
+   "LDveh_max": 114.9,
+   "L7_max": 0.0,
+   "L7_cero": 28,
+   "cruces_max": 0,
+   "evac_cruzan7_max": 1,
+   "evac_cero": 20,
+   "A_min": 2,
+   "n": 28
+  }
+ },
+ "LDveh_descomposicion": {
+  "P0": {
+   "cargador": 938.99,
+   "mixer": 191.67,
+   "fraccion_cargador": 0.83
+  },
+  "C1a": {
+   "cargador": 302.99,
+   "mixer": 97.5,
+   "fraccion_cargador": 0.757
+  },
+  "C2a": {
+   "cargador": 296.98,
+   "mixer": 367.81,
+   "fraccion_cargador": 0.447
+  },
+  "C2b": {
+   "cargador": 308.99,
+   "mixer": 180.53,
+   "fraccion_cargador": 0.631
+  },
+  "C3a": {
+   "cargador": 938.99,
+   "mixer": 322.28,
+   "fraccion_cargador": 0.744
+  }
+ },
+ "escala_implicita_P0": {
+  "cargador 1-2 (DAP 8/9: 18 m)": 3.73,
+  "mixer acceso-3 (DAP 6: 25 m)": 2.56,
+  "ayudante 2-5 (DAP 19: 16 m)": 5.27,
+  "retorno 5-3 (DAP 21: 14 m)": 4.92,
+  "calidad 4-3 (DAP 23/26: 21 m)": 5.05
+ },
+ "distancia_referencias_1_2_ur": 67.0,
+ "frontera_minima_entre_celdas_1_y_2_en_P0_ur": 7.91,
+ "grafo_pares_positivos_M0": {
+  "aristas": 11,
+  "plano": true
+ },
+ "orden_IDLorig_igual_a_IDLnorm": "140/180",
+ "P0_ultimo_con_IDL_original": "180/180",
+ "orden_base_criterio": [
+  "C2b",
+  "C3a",
+  "C2a",
+  "C1a"
+ ],
+ "pendiente_por_unidad_de_S": {
+  "IDL_original": 0.01471,
+  "IDL_norm": 0.00676,
+  "razon": 0.459
+ },
+ "IDLnorm_TM_con_act8": {
+  "P0": {
+   "TM-TU": 0.3,
+   "TM-TU-8y9": 0.248,
+   "TM-TA": 0.471,
+   "TM-TA-8y9": 0.417
+  },
+  "C1a": {
+   "TM-TU": 0.718,
+   "TM-TU-8y9": 0.733,
+   "TM-TA": 0.667,
+   "TM-TA-8y9": 0.683
+  },
+  "C2a": {
+   "TM-TU": 0.81,
+   "TM-TU-8y9": 0.813,
+   "TM-TA": 0.8,
+   "TM-TA-8y9": 0.803
+  },
+  "C2b": {
+   "TM-TU": 0.957,
+   "TM-TU-8y9": 0.964,
+   "TM-TA": 0.937,
+   "TM-TA-8y9": 0.943
+  },
+  "C3a": {
+   "TM-TU": 0.528,
+   "TM-TU-8y9": 0.463,
+   "TM-TA": 0.739,
+   "TM-TA-8y9": 0.672
+  }
+ },
+ "penalizacion_peatonal": {
+  "1.0": {
+   "P0": {
+    "LD_ped": 325.13,
+    "L7_ped": 169.51,
+    "cruces": 4,
+    "evac7": 2
+   },
+   "C1a": {
+    "LD_ped": 151.82,
+    "L7_ped": 22.5,
+    "cruces": 4,
+    "evac7": 1
+   },
+   "C2a": {
+    "LD_ped": 110.36,
+    "L7_ped": 0.0,
+    "cruces": 0,
+    "evac7": 0
+   },
+   "C2b": {
+    "LD_ped": 135.53,
+    "L7_ped": 0.0,
+    "cruces": 0,
+    "evac7": 0
+   },
+   "C3a": {
+    "LD_ped": 112.86,
+    "L7_ped": 0.0,
+    "cruces": 0,
+    "evac7": 0
+   }
+  },
+  "1.5": {
+   "P0": {
+    "LD_ped": 347.81,
+    "L7_ped": 82.0,
+    "cruces": 4,
+    "evac7": 2
+   },
+   "C1a": {
+    "LD_ped": 151.82,
+    "L7_ped": 18.02,
+    "cruces": 4,
+    "evac7": 1
+   },
+   "C2a": {
+    "LD_ped": 110.36,
+    "L7_ped": 0.0,
+    "cruces": 0,
+    "evac7": 0
+   },
+   "C2b": {
+    "LD_ped": 135.53,
+    "L7_ped": 0.0,
+    "cruces": 0,
+    "evac7": 0
+   },
+   "C3a": {
+    "LD_ped": 112.86,
+    "L7_ped": 0.0,
+    "cruces": 0,
+    "evac7": 0
+   }
+  },
+  "2.0": {
+   "P0": {
+    "LD_ped": 365.13,
+    "L7_ped": 61.21,
+    "cruces": 4,
+    "evac7": 2
+   },
+   "C1a": {
+    "LD_ped": 151.82,
+    "L7_ped": 18.02,
+    "cruces": 4,
+    "evac7": 1
+   },
+   "C2a": {
+    "LD_ped": 110.36,
+    "L7_ped": 0.0,
+    "cruces": 0,
+    "evac7": 0
+   },
+   "C2b": {
+    "LD_ped": 135.53,
+    "L7_ped": 0.0,
+    "cruces": 0,
+    "evac7": 0
+   },
+   "C3a": {
+    "LD_ped": 112.86,
+    "L7_ped": 0.0,
+    "cruces": 0,
+    "evac7": 0
+   }
+  },
+  "3.0": {
+   "P0": {
+    "LD_ped": 375.13,
+    "L7_ped": 54.14,
+    "cruces": 4,
+    "evac7": 2
+   },
+   "C1a": {
+    "LD_ped": 158.03,
+    "L7_ped": 12.07,
+    "cruces": 4,
+    "evac7": 1
+   },
+   "C2a": {
+    "LD_ped": 110.36,
+    "L7_ped": 0.0,
+    "cruces": 0,
+    "evac7": 0
+   },
+   "C2b": {
+    "LD_ped": 135.53,
+    "L7_ped": 0.0,
+    "cruces": 0,
+    "evac7": 0
+   },
+   "C3a": {
+    "LD_ped": 112.86,
+    "L7_ped": 0.0,
+    "cruces": 0,
+    "evac7": 0
+   }
+  },
+  "5.0": {
+   "P0": {
+    "LD_ped": 380.99,
+    "L7_ped": 52.07,
+    "cruces": 4,
+    "evac7": 2
+   },
+   "C1a": {
+    "LD_ped": 158.03,
+    "L7_ped": 12.07,
+    "cruces": 4,
+    "evac7": 1
+   },
+   "C2a": {
+    "LD_ped": 110.36,
+    "L7_ped": 0.0,
+    "cruces": 0,
+    "evac7": 0
+   },
+   "C2b": {
+    "LD_ped": 135.53,
+    "L7_ped": 0.0,
+    "cruces": 0,
+    "evac7": 0
+   },
+   "C3a": {
+    "LD_ped": 112.86,
+    "L7_ped": 0.0,
+    "cruces": 0,
+    "evac7": 0
+   }
+  }
+ },
+ "nota_empates": "L y L7 se informan sobre una ruta de costo minimo; ver comparacion F (coinciden con el modelo).",
+ "indice_de_forma_perimetro_relativo": {
+  "P0": {
+   "1": 1.61,
+   "2": 1.78,
+   "3": 1.32,
+   "4": 1.36,
+   "5": 1.29,
+   "6": 1.62,
+   "7": 1.53,
+   "8": 1.19
+  },
+  "C1a": {
+   "1": 1.45,
+   "2": 1.15,
+   "3": 1.57,
+   "4": 1.18,
+   "5": 1.99,
+   "6": 2.41,
+   "7": 2.88,
+   "8": 1.98
+  },
+  "C2a": {
+   "1": 1.49,
+   "2": 1.15,
+   "3": 1.57,
+   "4": 1.36,
+   "5": 1.53,
+   "6": 1.31,
+   "7": 3.12,
+   "8": 1.25
+  },
+  "C2b": {
+   "1": 1.89,
+   "2": 1.42,
+   "3": 1.08,
+   "4": 1.24,
+   "5": 1.25,
+   "6": 1.99,
+   "7": 1.78,
+   "8": 1.36
+  },
+  "C3a": {
+   "1": 1.61,
+   "2": 1.78,
+   "3": 1.32,
+   "4": 1.49,
+   "5": 1.43,
+   "6": 1.31,
+   "7": 1.73,
+   "8": 1.36
+  }
+ }
+}

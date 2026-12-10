@@ -1,0 +1,17 @@
+﻿grupo,indicador,actual,propuesta,cambio,fuente
+Flujo de materiales,"Flujo entre áreas contiguas, Ifo (%)",18.18,90.91,+72.73 pp,resultados_BIOCRETO.csv: Ifo
+Flujo de materiales,"Recorrido del cargador acopio–tolvas, d(1, 2) (u.r.)",67.07,22.07,−67.1 %,resultados_BIOCRETO.csv: d_cargador_1_2
+Flujo de materiales,"Recorrido del mixer acceso–zona de carga, d(acceso, 3) (u.r.)",63.89,60.18,−5.8 %,resultados_BIOCRETO.csv: d_acceso_3
+Flujo de materiales,"Carga–distancia vehicular, LDveh D-U (mov·u.r.)",1130.67,489.53,−56.7 %,resultados_BIOCRETO.csv: LD_veh_DU
+Flujo de materiales,"Carga–distancia vehicular, LDveh D-A (mov·u.r.)",325.81,224.68,−31.0 %,resultados_BIOCRETO.csv: LD_veh_DA
+Relaciones de cercanía e índice global,Relaciones A satisfechas,1 de 3,3 de 3,+2,resultados_BIOCRETO.csv: A_cumplidas
+Relaciones de cercanía e índice global,Relaciones X presentes,2 de 2,0 de 2,−2,resultados_BIOCRETO.csv: X_presentes
+Relaciones de cercanía e índice global,"Índice de relaciones, Ifs* (%)",33.78,94.59,+60.81 pp,resultados_BIOCRETO.csv: Ifs_norm
+Relaciones de cercanía e índice global,IDL* (0–1; α = 0.5),0.260,0.928,+0.668,resultados_BIOCRETO.csv: IDL_norm
+Circulación de personas y evacuación,"Carga–distancia peatonal, LDped (mov·u.r.)",365.13,135.53,−62.9 %,resultados_BIOCRETO.csv: LD_ped
+Circulación de personas y evacuación,"Recorrido peatonal dentro del patio, L7 (mov·u.r.)",61.21,0.00,−100.0 %,resultados_BIOCRETO.csv: L7_ped
+Circulación de personas y evacuación,Rutas de evacuación que cruzan el patio,2 de 4,0 de 4,−2,resultados_BIOCRETO.csv: evac_rutas_que_cruzan_7
+Circulación de personas y evacuación,Distancia del punto de encuentro al acceso (u.r.),31.82,127.60,+301.0 %,resultados_BIOCRETO.csv: d_8_acceso
+Factibilidad y robustez,Restricciones H1–H9 cumplidas,9 de 9,9 de 9,sin cambio,resultados_BIOCRETO.csv: H1-H9
+Factibilidad y robustez,Percentil del IDL* entre 1756 distribuciones factibles aleatorias,2.1,99.0,+96.9,analisis_complementarios/refuerzo/resultados/a3_percentiles.csv (AZAR_RES)
+Factibilidad y robustez,Escenarios de sensibilidad con IDL* mayor que en P0 (180; 28; 32 768),—,100 %,—,resultados/resumen_sensibilidad_evaluacion.csv; resumen_sensibilidad_construccion.csv; refuerzo/a4_aceptabilidad_rango.csv

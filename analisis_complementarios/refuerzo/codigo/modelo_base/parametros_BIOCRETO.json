@@ -1,0 +1,95 @@
+{
+  "_descripcion": "Parametros del modelo CORELAP/IDL de BIOCRETO S.A.C. Cada bloque indica su naturaleza: registro documental, confirmacion del autor, inferencia tecnica o supuesto de simulacion. Las coordenadas son unidades relativas (u.r.), no metros.",
+
+  "areas": {
+    "_naturaleza": "ocho areas aprobadas en el plan (registro documental)",
+    "1": "Agregados",
+    "2": "Tolvas / dosificacion",
+    "3": "Mezclado, mixers",
+    "4": "Laboratorio",
+    "5": "Administracion, oficina / comedor",
+    "6": "Almacen",
+    "7": "Estacionamiento / transito vehicular",
+    "8": "Punto de encuentro"
+  },
+
+  "matriz_relacional_partida_M0": {
+    "_naturaleza": "matriz relacional del plan aprobado; hipotesis de modelado",
+    "pares": {
+      "1-2": "A", "1-3": "U", "1-4": "U", "1-5": "U", "1-6": "U", "1-7": "I", "1-8": "U",
+      "2-3": "A", "2-4": "U", "2-5": "U", "2-6": "U", "2-7": "E", "2-8": "U",
+      "3-4": "E", "3-5": "O", "3-6": "O", "3-7": "I", "3-8": "U",
+      "4-5": "O", "4-6": "U", "4-7": "U", "4-8": "U",
+      "5-6": "O", "5-7": "X", "5-8": "A",
+      "6-7": "U", "6-8": "U",
+      "7-8": "X"
+    }
+  },
+
+  "revision_tecnica_MR": {
+    "_naturaleza": "inferencia tecnica de los autores del modelo; variante de sensibilidad, no sustituye a M0",
+    "cambios": {
+      "1-7": {"de": "I", "a": "E", "justificacion": "El acopio recibe agregados por camion (DAP 1-3) y el cargador frontal opera entre acopio y tolva; el acceso vehicular al acopio es una condicion de servicio frecuente."},
+      "3-7": {"de": "I", "a": "E", "justificacion": "Todo mixer entra, se estaciona en la zona de carga y sale por el patio (DAP 6, 28-29 y 39); sin conexion vehicular la zona de carga no funciona."},
+      "5-7": {"de": "X", "a": "U", "justificacion": "La guia de remision se entrega al operador del mixer (DAP 19-22) y la oficina se ubica junto al acceso en el plano; la separacion peaton-vehiculo se evalua con rutas, no con lejania de bloques."}
+    }
+  },
+
+  "escalas": {
+    "_naturaleza": "pesos definidos expresamente para el experimento; ver articulo, seccion 2.6",
+    "CR_TCR_Lee_Moore": {"A": 6, "E": 5, "I": 4, "O": 3, "U": 2, "X": 1},
+    "PR_colocacion": {
+      "exp5": {"A": 125, "E": 25, "I": 5, "O": 1, "U": 0, "X": -125},
+      "lin4": {"A": 4, "E": 3, "I": 2, "O": 1, "U": 0, "X": -4}
+    },
+    "R_IDL": {
+      "PG10": {"A": 10, "E": 5, "I": 3, "O": 2, "U": 0, "X": -10},
+      "PG10_X20": {"A": 10, "E": 5, "I": 3, "O": 2, "U": 0, "X": -20},
+      "lin4": {"A": 4, "E": 3, "I": 2, "O": 1, "U": 0, "X": -4}
+    }
+  },
+
+  "geometria": {
+    "_naturaleza": "contorno extraido del trazado vectorial (registro documental transformado); puntos de referencia estimados visualmente (inferencia); huellas y celdas (supuesto de simulacion)",
+    "contorno_rel": [[0.0, 112.99906], [43.70344, 0.0], [100.0, 61.23032], [99.10336, 64.00054], [65.47263, 151.98287], [13.94031, 120.22572]],
+    "referencias_rel": {
+      "1": [28.48, 124.34], "2": [34.54, 57.61], "3": [50.96, 59.75], "4": [79.29, 103.71],
+      "5": [85.72, 85.30], "6": [74.80, 38.19], "7": [58.10, 83.30], "8": [82.79, 64.39]
+    },
+    "acceso_rel": [96.64, 69.74],
+    "lado_celda_base": 2.5,
+    "lado_celda_sensibilidad": [2.0, 3.0],
+    "participaciones": {
+      "G-base": {"1": 20, "2": 7, "3": 8, "4": 5, "5": 9, "6": 7, "7": 38, "8": 6},
+      "G-patio": {"1": 18, "2": 7, "3": 8, "4": 4, "5": 8, "6": 6, "7": 44, "8": 5},
+      "G-acopio": {"1": 24, "2": 8, "3": 8, "4": 5, "5": 9, "6": 7, "7": 34, "8": 5}
+    },
+    "adyacencia_min_aristas": 1,
+    "adyacencia_min_aristas_sensibilidad": 2
+  },
+
+  "flujos_por_pedido": {
+    "_naturaleza": "intensidades por pedido observado derivadas del DAP (inferencia) y escenarios sinteticos (supuesto); unidad: movimiento modelado o segundo registrado",
+    "F-DU": {"1-2": 14, "2-3": 1, "3-7": 3, "2-5": 1, "3-5": 1, "3-4": 2},
+    "F-DA": {"1-2": 2, "2-3": 1, "3-7": 3, "2-5": 1, "3-5": 1, "3-4": 2},
+    "TM-TU": {"1-2": 840, "2-3": 300, "3-7": 35, "2-5": 20, "3-5": 20, "3-4": 60},
+    "TM-TA": {"1-2": 120, "2-3": 300, "3-7": 35, "2-5": 20, "3-5": 20, "3-4": 60},
+    "F-DU-S": {"1-2": 14, "2-3": 1, "3-7": 3, "2-5": 1, "3-5": 1, "3-4": 2, "1-7": 1, "2-7": 1}
+  },
+
+  "rutas": {
+    "_naturaleza": "supuesto de simulacion",
+    "penalizacion_peaton_en_area7": 2.0,
+    "vehiculares": [["acceso", "3", 3, "mixer: ingreso a carga, salida y retorno a lavado (DAP 6, 29, 39)"],
+                    ["1", "2", 14, "cargador frontal: 7 idas y 7 retornos (hipotesis D-U, DAP 8-9)"],
+                    ["acceso", "1", 0, "abastecimiento de agregados (frecuencia no registrada; solo conectividad)"],
+                    ["acceso", "2", 0, "abastecimiento de cemento a silos (frecuencia no registrada; solo conectividad)"]],
+    "peatonales": [["2", "5", 1, "ayudante de planta a oficina (DAP 19)"],
+                   ["5", "3", 1, "retorno con guia al operador del mixer (DAP 21-22)"],
+                   ["4", "3", 2, "personal de calidad ida y retorno (DAP 23 y 26)"]],
+    "evacuacion": [["4", "8"], ["5", "8"], ["6", "8"], ["3", "8"], ["8", "acceso"]]
+  },
+
+  "evaluacion_base": {"alpha": 0.5, "R": "PG10", "intensidad": "F-DU", "matriz": "M0"},
+  "sensibilidad": {"alpha": [0.25, 0.5, 0.75], "R": ["PG10", "PG10_X20", "lin4"], "intensidad": ["F-DU", "F-DA", "TM-TU", "TM-TA", "F-DU-S"], "matriz": ["M0", "MR"]}
+}

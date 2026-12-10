@@ -1,0 +1,11 @@
+{
+ "N_muestra": 32768,
+ "W_Kendall_rejilla_180": 0.9009953703703704,
+ "W_Kendall_muestra_continua": 0.8757904967293143,
+ "orden_modal": [
+  "C2b > C2a > C1a > C3 > P0",
+  "C2b > C2a > C3 > C1a > P0",
+  "C2b > C3 > C2a > C1a > P0"
+ ],
+ "frac_orden_base": 0.461822509765625
+}

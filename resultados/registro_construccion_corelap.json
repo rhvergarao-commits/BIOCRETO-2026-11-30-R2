@@ -1,0 +1,674 @@
+{
+ "P0": [
+  {
+   "objetivo": {
+    "1": 261,
+    "2": 91,
+    "3": 104,
+    "4": 65,
+    "5": 117,
+    "6": 91,
+    "7": 495,
+    "8": 78
+   },
+   "logrado": {
+    "1": 261,
+    "2": 91,
+    "3": 104,
+    "4": 65,
+    "5": 117,
+    "6": 91,
+    "7": 495,
+    "8": 78
+   },
+   "celdas_sin_asignar": 0,
+   "acceso": 1298,
+   "semillas": {
+    "1": [
+     223
+    ],
+    "2": [
+     278
+    ],
+    "3": [
+     640
+    ],
+    "4": [
+     1177
+    ],
+    "5": [
+     1251
+    ],
+    "6": [
+     1078
+    ],
+    "7": [
+     808,
+     959,
+     1094,
+     1197,
+     1264,
+     1298
+    ],
+    "8": [
+     1219
+    ]
+   },
+   "celdas_reasignadas_por_contiguidad": 1
+  }
+ ],
+ "C1a": [
+  {
+   "paso": 1,
+   "area": 2,
+   "modo": "CORELAP",
+   "motivo": "mayor TCR",
+   "tcr": 25,
+   "semilla": 649,
+   "PR": 0,
+   "PR_frontera": 0,
+   "perimetro_aristas": 44,
+   "semillas_evaluadas": 1,
+   "colocaciones_validas": 1,
+   "celdas": 91
+  },
+  {
+   "paso": 2,
+   "area": 3,
+   "modo": "CORELAP",
+   "motivo": "relacion A con 2",
+   "tcr": 25,
+   "semilla": 854,
+   "PR": 125,
+   "PR_frontera": 2500,
+   "perimetro_aristas": 64,
+   "semillas_evaluadas": 32,
+   "colocaciones_validas": 32,
+   "celdas": 104
+  },
+  {
+   "paso": 3,
+   "area": 1,
+   "modo": "CORELAP",
+   "motivo": "relacion A con 2",
+   "tcr": 20,
+   "semilla": 492,
+   "PR": 125,
+   "PR_frontera": 3000,
+   "perimetro_aristas": 94,
+   "semillas_evaluadas": 47,
+   "colocaciones_validas": 34,
+   "celdas": 261
+  },
+  {
+   "paso": 4,
+   "area": 7,
+   "modo": "CORELAP",
+   "motivo": "relacion E con 2",
+   "tcr": 19,
+   "semilla": 1017,
+   "PR": 10,
+   "PR_frontera": 520,
+   "perimetro_aristas": 256,
+   "semillas_evaluadas": 76,
+   "colocaciones_validas": 34,
+   "celdas": 495
+  },
+  {
+   "paso": 5,
+   "area": 4,
+   "modo": "CORELAP",
+   "motivo": "relacion E con 3",
+   "tcr": 18,
+   "semilla": 793,
+   "PR": 0,
+   "PR_frontera": 0,
+   "perimetro_aristas": 38,
+   "semillas_evaluadas": 46,
+   "colocaciones_validas": 27,
+   "celdas": 65
+  },
+  {
+   "paso": 6,
+   "area": 5,
+   "modo": "CORELAP",
+   "motivo": "relacion O con 3",
+   "tcr": 20,
+   "semilla": 989,
+   "PR": -124,
+   "PR_frontera": -851,
+   "perimetro_aristas": 86,
+   "semillas_evaluadas": 54,
+   "colocaciones_validas": 29,
+   "celdas": 117
+  },
+  {
+   "paso": 7,
+   "area": 8,
+   "modo": "CORELAP",
+   "motivo": "relacion A con 5",
+   "tcr": 17,
+   "semilla": 358,
+   "PR": 0,
+   "PR_frontera": 3000,
+   "perimetro_aristas": 70,
+   "semillas_evaluadas": 46,
+   "colocaciones_validas": 22,
+   "celdas": 78
+  },
+  {
+   "paso": 8,
+   "area": 6,
+   "modo": "CORELAP",
+   "motivo": "relacion O con 3",
+   "tcr": 16,
+   "semilla": 26,
+   "PR": 0,
+   "PR_frontera": 0,
+   "perimetro_aristas": 92,
+   "semillas_evaluadas": 33,
+   "colocaciones_validas": 33,
+   "celdas": 91
+  }
+ ],
+ "C1b": [
+  {
+   "paso": 1,
+   "area": 3,
+   "modo": "CORELAP",
+   "motivo": "mayor TCR",
+   "tcr": 25,
+   "semilla": 649,
+   "PR": 0,
+   "PR_frontera": 0,
+   "perimetro_aristas": 44,
+   "semillas_evaluadas": 1,
+   "colocaciones_validas": 1,
+   "celdas": 104
+  },
+  {
+   "paso": 2,
+   "area": 2,
+   "modo": "CORELAP",
+   "motivo": "relacion A con 3",
+   "tcr": 25,
+   "semilla": 960,
+   "PR": 125,
+   "PR_frontera": 2250,
+   "perimetro_aristas": 54,
+   "semillas_evaluadas": 36,
+   "colocaciones_validas": 36,
+   "celdas": 91
+  },
+  {
+   "paso": 3,
+   "area": 1,
+   "modo": "CORELAP",
+   "motivo": "relacion A con 2",
+   "tcr": 20,
+   "semilla": 1174,
+   "PR": 125,
+   "PR_frontera": 4500,
+   "perimetro_aristas": 128,
+   "semillas_evaluadas": 50,
+   "colocaciones_validas": 38,
+   "celdas": 261
+  },
+  {
+   "paso": 4,
+   "area": 4,
+   "modo": "CORELAP",
+   "motivo": "relacion E con 3",
+   "tcr": 18,
+   "semilla": 332,
+   "PR": 25,
+   "PR_frontera": 350,
+   "perimetro_aristas": 42,
+   "semillas_evaluadas": 52,
+   "colocaciones_validas": 42,
+   "celdas": 65
+  },
+  {
+   "paso": 5,
+   "area": 7,
+   "modo": "CORELAP",
+   "motivo": "relacion E con 2",
+   "tcr": 19,
+   "semilla": 826,
+   "PR": 10,
+   "PR_frontera": 270,
+   "perimetro_aristas": 204,
+   "semillas_evaluadas": 63,
+   "colocaciones_validas": 16,
+   "celdas": 495
+  },
+  {
+   "paso": 6,
+   "area": 5,
+   "modo": "CORELAP",
+   "motivo": "relacion O con 3",
+   "tcr": 20,
+   "semilla": 636,
+   "PR": -125,
+   "PR_frontera": -2125,
+   "perimetro_aristas": 54,
+   "semillas_evaluadas": 29,
+   "colocaciones_validas": 21,
+   "celdas": 117
+  },
+  {
+   "paso": 7,
+   "area": 8,
+   "modo": "CORELAP",
+   "motivo": "relacion A con 5",
+   "tcr": 17,
+   "semilla": 160,
+   "PR": 0,
+   "PR_frontera": 2625,
+   "perimetro_aristas": 76,
+   "semillas_evaluadas": 38,
+   "colocaciones_validas": 23,
+   "celdas": 78
+  },
+  {
+   "paso": 8,
+   "area": 6,
+   "modo": "CORELAP",
+   "motivo": "relacion O con 3",
+   "tcr": 16,
+   "semilla": 404,
+   "PR": 1,
+   "PR_frontera": 10,
+   "perimetro_aristas": 90,
+   "semillas_evaluadas": 26,
+   "colocaciones_validas": 26,
+   "celdas": 91
+  }
+ ],
+ "C2a": [
+  {
+   "paso": 1,
+   "area": 2,
+   "modo": "CORELAP",
+   "motivo": "mayor TCR",
+   "tcr": 25,
+   "semilla": 649,
+   "PR": 25,
+   "PR_frontera": 1100,
+   "perimetro_aristas": 44,
+   "semillas_evaluadas": 1,
+   "colocaciones_validas": 1,
+   "celdas": 91
+  },
+  {
+   "paso": 2,
+   "area": 3,
+   "modo": "CORELAP",
+   "motivo": "relacion A con 2",
+   "tcr": 25,
+   "semilla": 854,
+   "PR": 130,
+   "PR_frontera": 2720,
+   "perimetro_aristas": 64,
+   "semillas_evaluadas": 32,
+   "colocaciones_validas": 32,
+   "celdas": 104
+  },
+  {
+   "paso": 3,
+   "area": 1,
+   "modo": "CORELAP",
+   "motivo": "relacion A con 2",
+   "tcr": 20,
+   "semilla": 436,
+   "PR": 130,
+   "PR_frontera": 3330,
+   "perimetro_aristas": 96,
+   "semillas_evaluadas": 47,
+   "colocaciones_validas": 23,
+   "celdas": 261
+  },
+  {
+   "paso": 4,
+   "area": 4,
+   "modo": "CORELAP",
+   "motivo": "relacion E con 3",
+   "tcr": 18,
+   "semilla": 1163,
+   "PR": 25,
+   "PR_frontera": 425,
+   "perimetro_aristas": 44,
+   "semillas_evaluadas": 75,
+   "colocaciones_validas": 55,
+   "celdas": 65
+  },
+  {
+   "paso": 5,
+   "area": 5,
+   "modo": "CORELAP",
+   "motivo": "relacion O con 3",
+   "tcr": 20,
+   "semilla": 1011,
+   "PR": -123,
+   "PR_frontera": -1610,
+   "perimetro_aristas": 66,
+   "semillas_evaluadas": 87,
+   "colocaciones_validas": 56,
+   "celdas": 117
+  },
+  {
+   "paso": 6,
+   "area": 8,
+   "modo": "CORELAP",
+   "motivo": "relacion A con 5",
+   "tcr": 17,
+   "semilla": 1023,
+   "PR": 0,
+   "PR_frontera": -500,
+   "perimetro_aristas": 44,
+   "semillas_evaluadas": 75,
+   "colocaciones_validas": 20,
+   "celdas": 78
+  },
+  {
+   "paso": 7,
+   "area": 6,
+   "modo": "CORELAP",
+   "motivo": "relacion O con 3",
+   "tcr": 16,
+   "semilla": 795,
+   "PR": 1,
+   "PR_frontera": 15,
+   "perimetro_aristas": 50,
+   "semillas_evaluadas": 75,
+   "colocaciones_validas": 14,
+   "celdas": 91
+  },
+  {
+   "paso": 8,
+   "area": 7,
+   "modo": "espacio residual conexo (macroarea de maniobra)",
+   "tcr": 19,
+   "celdas": 495
+  }
+ ],
+ "C2b": [
+  {
+   "paso": 1,
+   "area": 3,
+   "modo": "CORELAP",
+   "motivo": "mayor TCR",
+   "tcr": 25,
+   "semilla": 649,
+   "PR": 5,
+   "PR_frontera": 220,
+   "perimetro_aristas": 44,
+   "semillas_evaluadas": 1,
+   "colocaciones_validas": 1,
+   "celdas": 104
+  },
+  {
+   "paso": 2,
+   "area": 2,
+   "modo": "CORELAP",
+   "motivo": "relacion A con 3",
+   "tcr": 25,
+   "semilla": 960,
+   "PR": 150,
+   "PR_frontera": 3150,
+   "perimetro_aristas": 54,
+   "semillas_evaluadas": 36,
+   "colocaciones_validas": 36,
+   "celdas": 91
+  },
+  {
+   "paso": 3,
+   "area": 1,
+   "modo": "CORELAP",
+   "motivo": "relacion A con 2",
+   "tcr": 20,
+   "semilla": 1102,
+   "PR": 130,
+   "PR_frontera": 4610,
+   "perimetro_aristas": 122,
+   "semillas_evaluadas": 50,
+   "colocaciones_validas": 21,
+   "celdas": 261
+  },
+  {
+   "paso": 4,
+   "area": 4,
+   "modo": "CORELAP",
+   "motivo": "relacion E con 3",
+   "tcr": 18,
+   "semilla": 331,
+   "PR": 25,
+   "PR_frontera": 325,
+   "perimetro_aristas": 40,
+   "semillas_evaluadas": 54,
+   "colocaciones_validas": 36,
+   "celdas": 65
+  },
+  {
+   "paso": 5,
+   "area": 5,
+   "modo": "CORELAP",
+   "motivo": "relacion O con 3",
+   "tcr": 20,
+   "semilla": 390,
+   "PR": -124,
+   "PR_frontera": -3741,
+   "perimetro_aristas": 54,
+   "semillas_evaluadas": 65,
+   "colocaciones_validas": 17,
+   "celdas": 117
+  },
+  {
+   "paso": 6,
+   "area": 8,
+   "modo": "CORELAP",
+   "motivo": "relacion A con 5",
+   "tcr": 17,
+   "semilla": 879,
+   "PR": 0,
+   "PR_frontera": -250,
+   "perimetro_aristas": 48,
+   "semillas_evaluadas": 70,
+   "colocaciones_validas": 11,
+   "celdas": 78
+  },
+  {
+   "paso": 7,
+   "area": 6,
+   "modo": "CORELAP",
+   "motivo": "relacion O con 3",
+   "tcr": 16,
+   "semilla": 399,
+   "PR": 1,
+   "PR_frontera": 27,
+   "perimetro_aristas": 76,
+   "semillas_evaluadas": 61,
+   "colocaciones_validas": 16,
+   "celdas": 91
+  },
+  {
+   "paso": 8,
+   "area": 7,
+   "modo": "espacio residual conexo (macroarea de maniobra)",
+   "tcr": 19,
+   "celdas": 495
+  }
+ ],
+ "C3a": [
+  {
+   "paso": 1,
+   "area": 1,
+   "modo": "ancla (estado de partida)",
+   "tcr": 20,
+   "celdas": 261
+  },
+  {
+   "paso": 2,
+   "area": 2,
+   "modo": "ancla (estado de partida)",
+   "tcr": 25,
+   "celdas": 91
+  },
+  {
+   "paso": 3,
+   "area": 3,
+   "modo": "ancla (estado de partida)",
+   "tcr": 25,
+   "celdas": 104
+  },
+  {
+   "paso": 4,
+   "area": 4,
+   "modo": "CORELAP",
+   "motivo": "relacion E con 3",
+   "tcr": 18,
+   "semilla": 354,
+   "PR": 25,
+   "PR_frontera": 400,
+   "perimetro_aristas": 48,
+   "semillas_evaluadas": 63,
+   "colocaciones_validas": 50,
+   "celdas": 65
+  },
+  {
+   "paso": 5,
+   "area": 5,
+   "modo": "CORELAP",
+   "motivo": "relacion O con 3",
+   "tcr": 20,
+   "semilla": 837,
+   "PR": -123,
+   "PR_frontera": -2603,
+   "perimetro_aristas": 62,
+   "semillas_evaluadas": 59,
+   "colocaciones_validas": 49,
+   "celdas": 117
+  },
+  {
+   "paso": 6,
+   "area": 8,
+   "modo": "CORELAP",
+   "motivo": "relacion A con 5",
+   "tcr": 17,
+   "semilla": 1214,
+   "PR": 0,
+   "PR_frontera": -875,
+   "perimetro_aristas": 48,
+   "semillas_evaluadas": 59,
+   "colocaciones_validas": 39,
+   "celdas": 78
+  },
+  {
+   "paso": 7,
+   "area": 6,
+   "modo": "CORELAP",
+   "motivo": "relacion O con 3",
+   "tcr": 16,
+   "semilla": 850,
+   "PR": 2,
+   "PR_frontera": 10,
+   "perimetro_aristas": 50,
+   "semillas_evaluadas": 62,
+   "colocaciones_validas": 38,
+   "celdas": 91
+  },
+  {
+   "paso": 8,
+   "area": 7,
+   "modo": "espacio residual conexo (macroarea de maniobra)",
+   "tcr": 19,
+   "celdas": 495
+  }
+ ],
+ "C3b": [
+  {
+   "paso": 1,
+   "area": 1,
+   "modo": "ancla (estado de partida)",
+   "tcr": 20,
+   "celdas": 261
+  },
+  {
+   "paso": 2,
+   "area": 2,
+   "modo": "ancla (estado de partida)",
+   "tcr": 25,
+   "celdas": 91
+  },
+  {
+   "paso": 3,
+   "area": 3,
+   "modo": "ancla (estado de partida)",
+   "tcr": 25,
+   "celdas": 104
+  },
+  {
+   "paso": 4,
+   "area": 4,
+   "modo": "CORELAP",
+   "motivo": "relacion E con 3",
+   "tcr": 18,
+   "semilla": 354,
+   "PR": 25,
+   "PR_frontera": 400,
+   "perimetro_aristas": 48,
+   "semillas_evaluadas": 63,
+   "colocaciones_validas": 50,
+   "celdas": 65
+  },
+  {
+   "paso": 5,
+   "area": 5,
+   "modo": "CORELAP",
+   "motivo": "relacion O con 3",
+   "tcr": 20,
+   "semilla": 837,
+   "PR": -123,
+   "PR_frontera": -2603,
+   "perimetro_aristas": 62,
+   "semillas_evaluadas": 59,
+   "colocaciones_validas": 49,
+   "celdas": 117
+  },
+  {
+   "paso": 6,
+   "area": 8,
+   "modo": "CORELAP",
+   "motivo": "relacion A con 5",
+   "tcr": 17,
+   "semilla": 1214,
+   "PR": 0,
+   "PR_frontera": -875,
+   "perimetro_aristas": 48,
+   "semillas_evaluadas": 59,
+   "colocaciones_validas": 39,
+   "celdas": 78
+  },
+  {
+   "paso": 7,
+   "area": 6,
+   "modo": "CORELAP",
+   "motivo": "relacion O con 3",
+   "tcr": 16,
+   "semilla": 850,
+   "PR": 2,
+   "PR_frontera": 10,
+   "perimetro_aristas": 50,
+   "semillas_evaluadas": 62,
+   "colocaciones_validas": 38,
+   "celdas": 91
+  },
+  {
+   "paso": 8,
+   "area": 7,
+   "modo": "espacio residual conexo (macroarea de maniobra)",
+   "tcr": 19,
+   "celdas": 495
+  }
+ ]
+}

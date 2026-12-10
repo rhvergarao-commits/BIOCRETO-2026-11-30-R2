@@ -1,0 +1,35 @@
+Comprobación del layout regenerado frente a los resultados del paquete
+
+P0: celdas distintas respecto de resultados/geometria_y_distribuciones.json = 0 de 1302
+C2b: celdas distintas respecto de resultados/geometria_y_distribuciones.json = 0 de 1302
+P0   IDL_norm                 script     0.259828  paquete     0.259828  igual
+P0   Ifo                      script    18.181818  paquete    18.181818  igual
+P0   Ifs_norm                 script    33.783784  paquete    33.783784  igual
+P0   A_cumplidas              script     1.000000  paquete     1.000000  igual
+P0   X_presentes              script     2.000000  paquete     2.000000  igual
+P0   d_acceso_3               script    63.890873  paquete    63.890873  igual
+P0   d_cargador_1_2           script    67.071068  paquete    67.071068  igual
+P0   LD_veh_DU                script  1130.667568  paquete  1130.667568  igual
+P0   LD_veh_DA                script   325.814755  paquete   325.814755  igual
+P0   LD_ped                   script   365.134560  paquete   365.134560  igual
+P0   L7_ped                   script    61.213203  paquete    61.213203  igual
+P0   evac_rutas_que_cruzan_7  script     2.000000  paquete     2.000000  igual
+P0   d_8_acceso               script    31.819805  paquete    31.819805  igual
+C2b  IDL_norm                 script     0.927518  paquete     0.927518  igual
+C2b  Ifo                      script    90.909091  paquete    90.909091  igual
+C2b  Ifs_norm                 script    94.594595  paquete    94.594595  igual
+C2b  A_cumplidas              script     3.000000  paquete     3.000000  igual
+C2b  X_presentes              script     0.000000  paquete     0.000000  igual
+C2b  d_acceso_3               script    60.177670  paquete    60.177670  igual
+C2b  d_cargador_1_2           script    22.071068  paquete    22.071068  igual
+C2b  LD_veh_DU                script   489.527958  paquete   489.527958  igual
+C2b  LD_veh_DA                script   224.675144  paquete   224.675144  igual
+C2b  LD_ped                   script   135.533009  paquete   135.533009  igual
+C2b  L7_ped                   script     0.000000  paquete     0.000000  igual
+C2b  evac_rutas_que_cruzan_7  script     0.000000  paquete     0.000000  igual
+C2b  d_8_acceso               script   127.604076  paquete   127.604076  igual
+
+Restricciones H1-H9: P0 factible; C2b factible
+Orden de colocación de CORELAP en C2b: 3 -> 2 -> 1 -> 4 -> 5 -> 8 -> 6 -> 7 (7 = espacio residual)
+
+RESULTADO: coincide con el paquete

@@ -1,0 +1,9 @@
+N,actividad,clase,cantidad,par_de_areas,ruta_P0_ur,ruta_C2b_ur,razon,distancia_actual_m,distancia_propuesta_m,tiempo_actual_s,tiempo_propuesto_s
+6,Estacionamiento de mixer en zona de carga,T,1,acceso–3,63.89,60.18,0.942,25,23.5,15,14.1
+8,Carga de agregados con el cucharón del cargador,O,7,1–2,67.07,22.07,0.329,18,5.9,120,120
+9,Traslado del cargador a zona de cargado,T,7,1–2,67.07,22.07,0.329,18,5.9,120,39.5
+19,Traslado del ayudante de planta a oficina,T,1,2–5,84.32,56.21,0.667,16,10.7,20,13.3
+21,Retorno hacia producción,T,1,5–3,68.89,37.25,0.541,14,7.6,20,10.8
+23,Traslado del personal de calidad con herramientas,T,1,4–3,105.96,21.04,0.199,21,4.2,30,6
+26,Retorno del personal de calidad al laboratorio,T,1,4–3,105.96,21.04,0.199,21,4.2,30,6
+39,Estacionamiento del mixer en zona de lavado,T,1,acceso–3,63.89,60.18,0.942,18,17,20,18.8

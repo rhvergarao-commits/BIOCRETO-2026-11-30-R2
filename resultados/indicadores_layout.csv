@@ -1,0 +1,10 @@
+indicador,clave,P0,C2b,cambio_porcentual
+"IDL* (0-1, mayor es mejor)",IDL_norm,0.259828,0.927518,257.0
+"Relaciones A satisfechas (de 3)",A_cumplidas,1.000000,3.000000,
+"Relaciones X adyacentes (de 2)",X_presentes,2.000000,0.000000,
+"Distancia del cargador 1-2 (u.r.)",d_cargador_1_2,67.071068,22.071068,-67.1
+"Distancia acceso-zona de carga 3 (u.r.)",d_acceso_3,63.890873,60.177670,-5.8
+"Carga-distancia vehicular D-U (mov·u.r.)",LD_veh_DU,1130.667568,489.527958,-56.7
+"Recorrido peatonal en el patio (mov·u.r.)",L7_ped,61.213203,0.000000,-100.0
+"Rutas de evacuación que cruzan el patio (de 4)",evac_rutas_que_cruzan_7,2.000000,0.000000,
+"Distancia punto de encuentro-acceso (u.r.)",d_8_acceso,31.819805,127.604076,301.0
