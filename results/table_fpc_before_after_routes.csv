@@ -1,0 +1,9 @@
+N,activity,class,quantity,area_pair,route_P0_ru,route_C2b_ru,ratio,current_distance_m,proposed_distance_m,current_time_s,proposed_time_s
+6,Parking of the mixer in the loading area,T,1,entrance–3,63.89,60.18,0.942,25,23.5,15,14.1
+8,Loading of aggregates with the loader bucket,O,7,1–2,67.07,22.07,0.329,18,5.9,120,120
+9,Travel of the loader to the loading area,T,7,1–2,67.07,22.07,0.329,18,5.9,120,39.5
+19,Walk of the plant assistant to the office,T,1,2–5,84.32,56.21,0.667,16,10.7,20,13.3
+21,Return to production,T,1,5–3,68.89,37.25,0.541,14,7.6,20,10.8
+23,Walk of the quality staff with their tools,T,1,4–3,105.96,21.04,0.199,21,4.2,30,6
+26,Return of the quality staff to the laboratory,T,1,4–3,105.96,21.04,0.199,21,4.2,30,6
+39,Parking of the mixer in the wash bay,T,1,entrance–3,63.89,60.18,0.942,18,17,20,18.8

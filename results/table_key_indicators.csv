@@ -1,0 +1,17 @@
+﻿group,indicator,current,proposed,change,source
+Material flow,"Flow between contiguous areas, Ifo (%)",18.18,90.91,+72.73 pp,results_BIOCRETO.csv: Ifo
+Material flow,"Loader travel stockpile–hoppers, d(1, 2) (r.u.)",67.07,22.07,−67.1%,results_BIOCRETO.csv: d_loader_1_2
+Material flow,"Mixer travel entrance–loading area, d(entrance, 3) (r.u.)",63.89,60.18,−5.8%,results_BIOCRETO.csv: d_entrance_3
+Material flow,"Vehicle load–distance, LDveh D-U (moves·r.u.)",1130.67,489.53,−56.7%,results_BIOCRETO.csv: LD_veh_DU
+Material flow,"Vehicle load–distance, LDveh D-A (moves·r.u.)",325.81,224.68,−31.0%,results_BIOCRETO.csv: LD_veh_DA
+Closeness relationships and overall index,A relationships satisfied,1 of 3,3 of 3,+2,results_BIOCRETO.csv: A_satisfied
+Closeness relationships and overall index,X relationships present,2 of 2,0 of 2,−2,results_BIOCRETO.csv: X_present
+Closeness relationships and overall index,"Closeness index, Ifs* (%)",33.78,94.59,+60.81 pp,results_BIOCRETO.csv: Ifs_norm
+Closeness relationships and overall index,LPI* (0–1; α = 0.5),0.260,0.928,+0.668,results_BIOCRETO.csv: LPI_norm
+Pedestrian circulation and evacuation,"Pedestrian load–distance, LDped (moves·r.u.)",365.13,135.53,−62.9%,results_BIOCRETO.csv: LD_ped
+Pedestrian circulation and evacuation,"Pedestrian travel within the yard, L7 (moves·r.u.)",61.21,0.00,−100.0%,results_BIOCRETO.csv: L7_ped
+Pedestrian circulation and evacuation,Evacuation routes that cross the yard,2 of 4,0 of 4,−2,results_BIOCRETO.csv: evac_routes_crossing_7
+Pedestrian circulation and evacuation,Distance from the assembly point to the entrance (r.u.),31.82,127.60,+301.0%,results_BIOCRETO.csv: d_8_entrance
+Feasibility and robustness,Constraints H1–H9 satisfied,9 of 9,9 of 9,no change,results_BIOCRETO.csv: H1-H9
+Feasibility and robustness,Percentile of LPI* among 1756 random feasible layouts,2.1,99.0,+96.9,global_analysis/results/a3_percentiles.csv (RAND_RES)
+Feasibility and robustness,Sensitivity scenarios with LPI* higher than in P0 (180; 28; 32 768),—,100%,—,results/evaluation_sensitivity_summary.csv; results/construction_sensitivity_summary.csv; global_analysis/results/a4_rank_acceptability.csv

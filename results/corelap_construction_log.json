@@ -1,0 +1,674 @@
+{
+ "P0": [
+  {
+   "target": {
+    "1": 261,
+    "2": 91,
+    "3": 104,
+    "4": 65,
+    "5": 117,
+    "6": 91,
+    "7": 495,
+    "8": 78
+   },
+   "achieved": {
+    "1": 261,
+    "2": 91,
+    "3": 104,
+    "4": 65,
+    "5": 117,
+    "6": 91,
+    "7": 495,
+    "8": 78
+   },
+   "unassigned_cells": 0,
+   "entrance": 1298,
+   "seeds": {
+    "1": [
+     223
+    ],
+    "2": [
+     278
+    ],
+    "3": [
+     640
+    ],
+    "4": [
+     1177
+    ],
+    "5": [
+     1251
+    ],
+    "6": [
+     1078
+    ],
+    "7": [
+     808,
+     959,
+     1094,
+     1197,
+     1264,
+     1298
+    ],
+    "8": [
+     1219
+    ]
+   },
+   "cells_reassigned_for_contiguity": 1
+  }
+ ],
+ "C1a": [
+  {
+   "step": 1,
+   "area": 2,
+   "mode": "CORELAP",
+   "reason": "highest TCR",
+   "tcr": 25,
+   "seed": 649,
+   "PR": 0,
+   "PR_boundary": 0,
+   "perimeter_edges": 44,
+   "seeds_evaluated": 1,
+   "valid_placements": 1,
+   "cells": 91
+  },
+  {
+   "step": 2,
+   "area": 3,
+   "mode": "CORELAP",
+   "reason": "relationship A with 2",
+   "tcr": 25,
+   "seed": 854,
+   "PR": 125,
+   "PR_boundary": 2500,
+   "perimeter_edges": 64,
+   "seeds_evaluated": 32,
+   "valid_placements": 32,
+   "cells": 104
+  },
+  {
+   "step": 3,
+   "area": 1,
+   "mode": "CORELAP",
+   "reason": "relationship A with 2",
+   "tcr": 20,
+   "seed": 492,
+   "PR": 125,
+   "PR_boundary": 3000,
+   "perimeter_edges": 94,
+   "seeds_evaluated": 47,
+   "valid_placements": 34,
+   "cells": 261
+  },
+  {
+   "step": 4,
+   "area": 7,
+   "mode": "CORELAP",
+   "reason": "relationship E with 2",
+   "tcr": 19,
+   "seed": 1017,
+   "PR": 10,
+   "PR_boundary": 520,
+   "perimeter_edges": 256,
+   "seeds_evaluated": 76,
+   "valid_placements": 34,
+   "cells": 495
+  },
+  {
+   "step": 5,
+   "area": 4,
+   "mode": "CORELAP",
+   "reason": "relationship E with 3",
+   "tcr": 18,
+   "seed": 793,
+   "PR": 0,
+   "PR_boundary": 0,
+   "perimeter_edges": 38,
+   "seeds_evaluated": 46,
+   "valid_placements": 27,
+   "cells": 65
+  },
+  {
+   "step": 6,
+   "area": 5,
+   "mode": "CORELAP",
+   "reason": "relationship O with 3",
+   "tcr": 20,
+   "seed": 989,
+   "PR": -124,
+   "PR_boundary": -851,
+   "perimeter_edges": 86,
+   "seeds_evaluated": 54,
+   "valid_placements": 29,
+   "cells": 117
+  },
+  {
+   "step": 7,
+   "area": 8,
+   "mode": "CORELAP",
+   "reason": "relationship A with 5",
+   "tcr": 17,
+   "seed": 358,
+   "PR": 0,
+   "PR_boundary": 3000,
+   "perimeter_edges": 70,
+   "seeds_evaluated": 46,
+   "valid_placements": 22,
+   "cells": 78
+  },
+  {
+   "step": 8,
+   "area": 6,
+   "mode": "CORELAP",
+   "reason": "relationship O with 3",
+   "tcr": 16,
+   "seed": 26,
+   "PR": 0,
+   "PR_boundary": 0,
+   "perimeter_edges": 92,
+   "seeds_evaluated": 33,
+   "valid_placements": 33,
+   "cells": 91
+  }
+ ],
+ "C1b": [
+  {
+   "step": 1,
+   "area": 3,
+   "mode": "CORELAP",
+   "reason": "highest TCR",
+   "tcr": 25,
+   "seed": 649,
+   "PR": 0,
+   "PR_boundary": 0,
+   "perimeter_edges": 44,
+   "seeds_evaluated": 1,
+   "valid_placements": 1,
+   "cells": 104
+  },
+  {
+   "step": 2,
+   "area": 2,
+   "mode": "CORELAP",
+   "reason": "relationship A with 3",
+   "tcr": 25,
+   "seed": 960,
+   "PR": 125,
+   "PR_boundary": 2250,
+   "perimeter_edges": 54,
+   "seeds_evaluated": 36,
+   "valid_placements": 36,
+   "cells": 91
+  },
+  {
+   "step": 3,
+   "area": 1,
+   "mode": "CORELAP",
+   "reason": "relationship A with 2",
+   "tcr": 20,
+   "seed": 1174,
+   "PR": 125,
+   "PR_boundary": 4500,
+   "perimeter_edges": 128,
+   "seeds_evaluated": 50,
+   "valid_placements": 38,
+   "cells": 261
+  },
+  {
+   "step": 4,
+   "area": 4,
+   "mode": "CORELAP",
+   "reason": "relationship E with 3",
+   "tcr": 18,
+   "seed": 332,
+   "PR": 25,
+   "PR_boundary": 350,
+   "perimeter_edges": 42,
+   "seeds_evaluated": 52,
+   "valid_placements": 42,
+   "cells": 65
+  },
+  {
+   "step": 5,
+   "area": 7,
+   "mode": "CORELAP",
+   "reason": "relationship E with 2",
+   "tcr": 19,
+   "seed": 826,
+   "PR": 10,
+   "PR_boundary": 270,
+   "perimeter_edges": 204,
+   "seeds_evaluated": 63,
+   "valid_placements": 16,
+   "cells": 495
+  },
+  {
+   "step": 6,
+   "area": 5,
+   "mode": "CORELAP",
+   "reason": "relationship O with 3",
+   "tcr": 20,
+   "seed": 636,
+   "PR": -125,
+   "PR_boundary": -2125,
+   "perimeter_edges": 54,
+   "seeds_evaluated": 29,
+   "valid_placements": 21,
+   "cells": 117
+  },
+  {
+   "step": 7,
+   "area": 8,
+   "mode": "CORELAP",
+   "reason": "relationship A with 5",
+   "tcr": 17,
+   "seed": 160,
+   "PR": 0,
+   "PR_boundary": 2625,
+   "perimeter_edges": 76,
+   "seeds_evaluated": 38,
+   "valid_placements": 23,
+   "cells": 78
+  },
+  {
+   "step": 8,
+   "area": 6,
+   "mode": "CORELAP",
+   "reason": "relationship O with 3",
+   "tcr": 16,
+   "seed": 404,
+   "PR": 1,
+   "PR_boundary": 10,
+   "perimeter_edges": 90,
+   "seeds_evaluated": 26,
+   "valid_placements": 26,
+   "cells": 91
+  }
+ ],
+ "C2a": [
+  {
+   "step": 1,
+   "area": 2,
+   "mode": "CORELAP",
+   "reason": "highest TCR",
+   "tcr": 25,
+   "seed": 649,
+   "PR": 25,
+   "PR_boundary": 1100,
+   "perimeter_edges": 44,
+   "seeds_evaluated": 1,
+   "valid_placements": 1,
+   "cells": 91
+  },
+  {
+   "step": 2,
+   "area": 3,
+   "mode": "CORELAP",
+   "reason": "relationship A with 2",
+   "tcr": 25,
+   "seed": 854,
+   "PR": 130,
+   "PR_boundary": 2720,
+   "perimeter_edges": 64,
+   "seeds_evaluated": 32,
+   "valid_placements": 32,
+   "cells": 104
+  },
+  {
+   "step": 3,
+   "area": 1,
+   "mode": "CORELAP",
+   "reason": "relationship A with 2",
+   "tcr": 20,
+   "seed": 436,
+   "PR": 130,
+   "PR_boundary": 3330,
+   "perimeter_edges": 96,
+   "seeds_evaluated": 47,
+   "valid_placements": 23,
+   "cells": 261
+  },
+  {
+   "step": 4,
+   "area": 4,
+   "mode": "CORELAP",
+   "reason": "relationship E with 3",
+   "tcr": 18,
+   "seed": 1163,
+   "PR": 25,
+   "PR_boundary": 425,
+   "perimeter_edges": 44,
+   "seeds_evaluated": 75,
+   "valid_placements": 55,
+   "cells": 65
+  },
+  {
+   "step": 5,
+   "area": 5,
+   "mode": "CORELAP",
+   "reason": "relationship O with 3",
+   "tcr": 20,
+   "seed": 1011,
+   "PR": -123,
+   "PR_boundary": -1610,
+   "perimeter_edges": 66,
+   "seeds_evaluated": 87,
+   "valid_placements": 56,
+   "cells": 117
+  },
+  {
+   "step": 6,
+   "area": 8,
+   "mode": "CORELAP",
+   "reason": "relationship A with 5",
+   "tcr": 17,
+   "seed": 1023,
+   "PR": 0,
+   "PR_boundary": -500,
+   "perimeter_edges": 44,
+   "seeds_evaluated": 75,
+   "valid_placements": 20,
+   "cells": 78
+  },
+  {
+   "step": 7,
+   "area": 6,
+   "mode": "CORELAP",
+   "reason": "relationship O with 3",
+   "tcr": 16,
+   "seed": 795,
+   "PR": 1,
+   "PR_boundary": 15,
+   "perimeter_edges": 50,
+   "seeds_evaluated": 75,
+   "valid_placements": 14,
+   "cells": 91
+  },
+  {
+   "step": 8,
+   "area": 7,
+   "mode": "connected residual space (maneuvering macro-area)",
+   "tcr": 19,
+   "cells": 495
+  }
+ ],
+ "C2b": [
+  {
+   "step": 1,
+   "area": 3,
+   "mode": "CORELAP",
+   "reason": "highest TCR",
+   "tcr": 25,
+   "seed": 649,
+   "PR": 5,
+   "PR_boundary": 220,
+   "perimeter_edges": 44,
+   "seeds_evaluated": 1,
+   "valid_placements": 1,
+   "cells": 104
+  },
+  {
+   "step": 2,
+   "area": 2,
+   "mode": "CORELAP",
+   "reason": "relationship A with 3",
+   "tcr": 25,
+   "seed": 960,
+   "PR": 150,
+   "PR_boundary": 3150,
+   "perimeter_edges": 54,
+   "seeds_evaluated": 36,
+   "valid_placements": 36,
+   "cells": 91
+  },
+  {
+   "step": 3,
+   "area": 1,
+   "mode": "CORELAP",
+   "reason": "relationship A with 2",
+   "tcr": 20,
+   "seed": 1102,
+   "PR": 130,
+   "PR_boundary": 4610,
+   "perimeter_edges": 122,
+   "seeds_evaluated": 50,
+   "valid_placements": 21,
+   "cells": 261
+  },
+  {
+   "step": 4,
+   "area": 4,
+   "mode": "CORELAP",
+   "reason": "relationship E with 3",
+   "tcr": 18,
+   "seed": 331,
+   "PR": 25,
+   "PR_boundary": 325,
+   "perimeter_edges": 40,
+   "seeds_evaluated": 54,
+   "valid_placements": 36,
+   "cells": 65
+  },
+  {
+   "step": 5,
+   "area": 5,
+   "mode": "CORELAP",
+   "reason": "relationship O with 3",
+   "tcr": 20,
+   "seed": 390,
+   "PR": -124,
+   "PR_boundary": -3741,
+   "perimeter_edges": 54,
+   "seeds_evaluated": 65,
+   "valid_placements": 17,
+   "cells": 117
+  },
+  {
+   "step": 6,
+   "area": 8,
+   "mode": "CORELAP",
+   "reason": "relationship A with 5",
+   "tcr": 17,
+   "seed": 879,
+   "PR": 0,
+   "PR_boundary": -250,
+   "perimeter_edges": 48,
+   "seeds_evaluated": 70,
+   "valid_placements": 11,
+   "cells": 78
+  },
+  {
+   "step": 7,
+   "area": 6,
+   "mode": "CORELAP",
+   "reason": "relationship O with 3",
+   "tcr": 16,
+   "seed": 399,
+   "PR": 1,
+   "PR_boundary": 27,
+   "perimeter_edges": 76,
+   "seeds_evaluated": 61,
+   "valid_placements": 16,
+   "cells": 91
+  },
+  {
+   "step": 8,
+   "area": 7,
+   "mode": "connected residual space (maneuvering macro-area)",
+   "tcr": 19,
+   "cells": 495
+  }
+ ],
+ "C3a": [
+  {
+   "step": 1,
+   "area": 1,
+   "mode": "anchor (baseline)",
+   "tcr": 20,
+   "cells": 261
+  },
+  {
+   "step": 2,
+   "area": 2,
+   "mode": "anchor (baseline)",
+   "tcr": 25,
+   "cells": 91
+  },
+  {
+   "step": 3,
+   "area": 3,
+   "mode": "anchor (baseline)",
+   "tcr": 25,
+   "cells": 104
+  },
+  {
+   "step": 4,
+   "area": 4,
+   "mode": "CORELAP",
+   "reason": "relationship E with 3",
+   "tcr": 18,
+   "seed": 354,
+   "PR": 25,
+   "PR_boundary": 400,
+   "perimeter_edges": 48,
+   "seeds_evaluated": 63,
+   "valid_placements": 50,
+   "cells": 65
+  },
+  {
+   "step": 5,
+   "area": 5,
+   "mode": "CORELAP",
+   "reason": "relationship O with 3",
+   "tcr": 20,
+   "seed": 837,
+   "PR": -123,
+   "PR_boundary": -2603,
+   "perimeter_edges": 62,
+   "seeds_evaluated": 59,
+   "valid_placements": 49,
+   "cells": 117
+  },
+  {
+   "step": 6,
+   "area": 8,
+   "mode": "CORELAP",
+   "reason": "relationship A with 5",
+   "tcr": 17,
+   "seed": 1214,
+   "PR": 0,
+   "PR_boundary": -875,
+   "perimeter_edges": 48,
+   "seeds_evaluated": 59,
+   "valid_placements": 39,
+   "cells": 78
+  },
+  {
+   "step": 7,
+   "area": 6,
+   "mode": "CORELAP",
+   "reason": "relationship O with 3",
+   "tcr": 16,
+   "seed": 850,
+   "PR": 2,
+   "PR_boundary": 10,
+   "perimeter_edges": 50,
+   "seeds_evaluated": 62,
+   "valid_placements": 38,
+   "cells": 91
+  },
+  {
+   "step": 8,
+   "area": 7,
+   "mode": "connected residual space (maneuvering macro-area)",
+   "tcr": 19,
+   "cells": 495
+  }
+ ],
+ "C3b": [
+  {
+   "step": 1,
+   "area": 1,
+   "mode": "anchor (baseline)",
+   "tcr": 20,
+   "cells": 261
+  },
+  {
+   "step": 2,
+   "area": 2,
+   "mode": "anchor (baseline)",
+   "tcr": 25,
+   "cells": 91
+  },
+  {
+   "step": 3,
+   "area": 3,
+   "mode": "anchor (baseline)",
+   "tcr": 25,
+   "cells": 104
+  },
+  {
+   "step": 4,
+   "area": 4,
+   "mode": "CORELAP",
+   "reason": "relationship E with 3",
+   "tcr": 18,
+   "seed": 354,
+   "PR": 25,
+   "PR_boundary": 400,
+   "perimeter_edges": 48,
+   "seeds_evaluated": 63,
+   "valid_placements": 50,
+   "cells": 65
+  },
+  {
+   "step": 5,
+   "area": 5,
+   "mode": "CORELAP",
+   "reason": "relationship O with 3",
+   "tcr": 20,
+   "seed": 837,
+   "PR": -123,
+   "PR_boundary": -2603,
+   "perimeter_edges": 62,
+   "seeds_evaluated": 59,
+   "valid_placements": 49,
+   "cells": 117
+  },
+  {
+   "step": 6,
+   "area": 8,
+   "mode": "CORELAP",
+   "reason": "relationship A with 5",
+   "tcr": 17,
+   "seed": 1214,
+   "PR": 0,
+   "PR_boundary": -875,
+   "perimeter_edges": 48,
+   "seeds_evaluated": 59,
+   "valid_placements": 39,
+   "cells": 78
+  },
+  {
+   "step": 7,
+   "area": 6,
+   "mode": "CORELAP",
+   "reason": "relationship O with 3",
+   "tcr": 16,
+   "seed": 850,
+   "PR": 2,
+   "PR_boundary": 10,
+   "perimeter_edges": 50,
+   "seeds_evaluated": 62,
+   "valid_placements": 38,
+   "cells": 91
+  },
+  {
+   "step": 8,
+   "area": 7,
+   "mode": "connected residual space (maneuvering macro-area)",
+   "tcr": 19,
+   "cells": 495
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+N,excel_row,description,quantity,recorded_distance_m,recorded_time_s,classification,time_TU_s,time_TA_s,distance_DU_m,distance_DA_m
+1,20,Receipt of raw materials,1,12,30,O,30,30,12,12
+2,21,Inspection of raw materials,1,2,60,I,60,60,2,2
+3,22,Unloading of raw materials,1,23,60,O,60,60,23,23
+4,23,Storage of materials,1,2,60,S,60,60,2,2
+5,24,Instruction to the mixer operator to load,1,0,5,O,5,5,0,0
+6,25,Parking of the mixer in the loading area,1,25,15,T,15,15,25,25
+7,26,Instruction to the front-end loader operator to start,1,0,5,O,5,5,0,0
+8,27,Loading of aggregates with the loader bucket,7,18,120,O,840,120,126,18
+9,28,Travel of the loader to the loading area,7,18,120,T,840,120,126,18
+10,29,Emptying of the bucket into the hopper,7,0,240,O,1680,240,0,0
+11,30,Start of the mixer drum rotation,1,5,3,O,3,3,5,5
+12,31,Discharge of water and admixture into the mixer drum,1,8,150,O,150,150,8,8
+13,32,Transfer of aggregates to the mixer drum,1,5,300,T,300,300,5,5
+14,33,Weight check of the raw materials,1,8,60,I,60,60,8,8
+15,34,Opening of the silo gate,1,0,3,O,3,3,0,0
+16,35,Discharge of the cement,1,0,100,O,100,100,0,0
+17,36,Closing of the silo gate,1,0,3,O,3,3,0,0
+18,37,Adjustment of the mix with water,1,0,60,O,60,60,0,0
+19,38,Walk of the plant assistant to the office,1,16,20,T,20,20,16,16
+20,39,Handover of the delivery note,1,0,2,O,2,2,0,0
+21,40,Return to production,1,14,20,T,20,20,14,14
+22,41,Handover of the delivery note to the mixer operator,1,0,2,O,2,2,0,0
+23,42,Walk of the quality staff with their tools,1,21,30,T,30,30,21,21
+24,43,Pouring of concrete into a wheelbarrow,1,1,5,O,5,5,1,1
+25,44,"Consistency check, slump test",1,1,60,I,60,60,1,1
+26,45,Return of the quality staff to the laboratory,1,21,30,T,30,30,21,21
+27,46,Placement of the security seal on the mixer,1,2,10,O,10,10,2,2
+28,47,Signals to the operator to start the trip,1,0,5,O,5,5,0,0
+29,48,Trip to the construction site,1,,1200,T,1200,1200,,
+30,49,Parking at the pouring location,1,10,60,T,60,60,10,10
+31,50,Receipt of the load by the site supervisor,1,2,20,O,20,20,2,2
+32,51,Removal of the security seal,1,1,5,O,5,5,1,1
+33,52,Pouring of concrete into a wheelbarrow,1,1,5,O,5,5,1,1
+34,53,"Consistency check, slump test",1,1,60,I,60,60,1,1
+35,54,Discharge order,1,4,5,O,5,5,4,4
+36,55,Discharge of the product,1,6,300,O,300,300,6,6
+37,56,Cleaning of the chute at the site,1,8,20,O,20,20,8,8
+38,57,Return to the plant,1,,1200,T,1200,1200,,
+39,58,Parking of the mixer in the wash bay,1,18,20,T,20,20,18,18
+40,59,Washing of the drum,1,8,900,O,900,900,8,8

@@ -1,0 +1,41 @@
+N,description,quantity,classification,area_pair,distance_ratio,time_ratio,proposed_distance_m,proposed_time_s,time_TU_s,time_TA_s,distance_DU_m,distance_DA_m
+1,Receipt of raw materials,1,O,,1.0000,1.0000,12,30,30,30,12,12
+2,Inspection of raw materials,1,I,,1.0000,1.0000,2,60,60,60,2,2
+3,Unloading of raw materials,1,O,,1.0000,1.0000,23,60,60,60,23,23
+4,Storage of materials,1,S,,1.0000,1.0000,2,60,60,60,2,2
+5,Instruction to the mixer operator to load,1,O,,1.0000,1.0000,0,5,5,5,0,0
+6,Parking of the mixer in the loading area,1,T,entrance–3,0.9419,0.9419,23.5,14.1,14.1,14.1,23.5,23.5
+7,Instruction to the front-end loader operator to start,1,O,,1.0000,1.0000,0,5,5,5,0,0
+8,Loading of aggregates with the loader bucket,7,O,1–2,0.3291,1.0000,5.9,120,840,120,41.3,5.9
+9,Travel of the loader to the loading area,7,T,1–2,0.3291,0.3291,5.9,39.5,276.5,39.5,41.3,5.9
+10,Emptying of the bucket into the hopper,7,O,,1.0000,1.0000,0,240,1680,240,0,0
+11,Start of the mixer drum rotation,1,O,,1.0000,1.0000,5,3,3,3,5,5
+12,Discharge of water and admixture into the mixer drum,1,O,,1.0000,1.0000,8,150,150,150,8,8
+13,Transfer of aggregates to the mixer drum,1,T,,1.0000,1.0000,5,300,300,300,5,5
+14,Weight check of the raw materials,1,I,,1.0000,1.0000,8,60,60,60,8,8
+15,Opening of the silo gate,1,O,,1.0000,1.0000,0,3,3,3,0,0
+16,Discharge of the cement,1,O,,1.0000,1.0000,0,100,100,100,0,0
+17,Closing of the silo gate,1,O,,1.0000,1.0000,0,3,3,3,0,0
+18,Adjustment of the mix with water,1,O,,1.0000,1.0000,0,60,60,60,0,0
+19,Walk of the plant assistant to the office,1,T,2–5,0.6667,0.6667,10.7,13.3,13.3,13.3,10.7,10.7
+20,Handover of the delivery note,1,O,,1.0000,1.0000,0,2,2,2,0,0
+21,Return to production,1,T,5–3,0.5407,0.5407,7.6,10.8,10.8,10.8,7.6,7.6
+22,Handover of the delivery note to the mixer operator,1,O,,1.0000,1.0000,0,2,2,2,0,0
+23,Walk of the quality staff with their tools,1,T,4–3,0.1985,0.1985,4.2,6,6,6,4.2,4.2
+24,Pouring of concrete into a wheelbarrow,1,O,,1.0000,1.0000,1,5,5,5,1,1
+25,"Consistency check, slump test",1,I,,1.0000,1.0000,1,60,60,60,1,1
+26,Return of the quality staff to the laboratory,1,T,4–3,0.1985,0.1985,4.2,6,6,6,4.2,4.2
+27,Placement of the security seal on the mixer,1,O,,1.0000,1.0000,2,10,10,10,2,2
+28,Signals to the operator to start the trip,1,O,,1.0000,1.0000,0,5,5,5,0,0
+29,Trip to the construction site,1,T,,1.0000,1.0000,,1200,1200,1200,,
+30,Parking at the pouring location,1,T,,1.0000,1.0000,10,60,60,60,10,10
+31,Receipt of the load by the site supervisor,1,O,,1.0000,1.0000,2,20,20,20,2,2
+32,Removal of the security seal,1,O,,1.0000,1.0000,1,5,5,5,1,1
+33,Pouring of concrete into a wheelbarrow,1,O,,1.0000,1.0000,1,5,5,5,1,1
+34,"Consistency check, slump test",1,I,,1.0000,1.0000,1,60,60,60,1,1
+35,Discharge order,1,O,,1.0000,1.0000,4,5,5,5,4,4
+36,Discharge of the product,1,O,,1.0000,1.0000,6,300,300,300,6,6
+37,Cleaning of the chute at the site,1,O,,1.0000,1.0000,8,20,20,20,8,8
+38,Return to the plant,1,T,,1.0000,1.0000,,1200,1200,1200,,
+39,Parking of the mixer in the wash bay,1,T,entrance–3,0.9419,0.9419,17,18.8,18.8,18.8,17,17
+40,Washing of the drum,1,O,,1.0000,1.0000,8,900,900,900,8,8

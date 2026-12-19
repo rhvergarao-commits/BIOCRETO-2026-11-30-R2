@@ -1,0 +1,252 @@
+{
+ "fpc": {
+  "n_records": 40,
+  "sum_of_quantities": 58,
+  "sum_of_unweighted_distances_m": 261,
+  "sum_of_distances_weighted_8_9_m": 477,
+  "sum_of_times_TA_s": 5373,
+  "sum_of_times_TU_s": 8253,
+  "tasks_8_10_TU_s": 3360,
+  "tasks_8_10_TA_s": 480,
+  "rec_1_28_TU_s": 4458,
+  "rec_1_28_TA_s": 1578,
+  "rec_1_28_DA_m": 202,
+  "rec_1_28_DU_m": 418,
+  "rec_29_38_known_m": 33,
+  "rec_29_38_s": 2875,
+  "rec_29_38_unrecorded_distances": 2,
+  "rec_39_40_m": 26,
+  "rec_39_40_s": 920,
+  "class_counts": {
+   "O": 24,
+   "I": 4,
+   "S": 1,
+   "T": 11
+  },
+  "by_class": {
+   "O": {
+    "n": 24,
+    "TU_s": 4218,
+    "TA_s": 2058,
+    "DU_m": 207,
+    "DA_m": 99
+   },
+   "T": {
+    "n": 11,
+    "TU_s": 3735,
+    "TA_s": 3015,
+    "DU_m": 256,
+    "DA_m": 148
+   },
+   "I": {
+    "n": 4,
+    "TU_s": 240,
+    "TA_s": 240,
+    "DU_m": 12,
+    "DA_m": 12
+   },
+   "S": {
+    "n": 1,
+    "TU_s": 60,
+    "TA_s": 60,
+    "DU_m": 2,
+    "DA_m": 2
+   },
+   "D": {
+    "n": 0,
+    "TU_s": 0,
+    "TA_s": 0,
+    "DU_m": 0,
+    "DA_m": 0
+   }
+  },
+  "share_of_recorded_operations": 0.6
+ },
+ "matrix": {
+  "counts_M0": {
+   "A": 3,
+   "U": 15,
+   "I": 2,
+   "E": 2,
+   "O": 4,
+   "X": 2
+  },
+  "counts_MR": {
+   "A": 3,
+   "U": 16,
+   "E": 4,
+   "O": 4,
+   "X": 1
+  },
+  "TCR_M0": {
+   "1": 20,
+   "2": 25,
+   "3": 25,
+   "4": 18,
+   "5": 20,
+   "6": 16,
+   "7": 19,
+   "8": 17
+  },
+  "TCR_MR": {
+   "1": 21,
+   "2": 25,
+   "3": 26,
+   "4": 18,
+   "5": 21,
+   "6": 16,
+   "7": 22,
+   "8": 17
+  }
+ },
+ "grid": {
+  "side": 2.5,
+  "cells": 1302,
+  "polygon_area_ru2": 8134.614310772351,
+  "cells_area_ru2": 8137.5,
+  "targets": {
+   "1": 261,
+   "2": 91,
+   "3": 104,
+   "4": 65,
+   "5": 117,
+   "6": 91,
+   "7": 495,
+   "8": 78
+  }
+ },
+ "cells_differing_between_configurations": {
+  "P0-C1a": 1133,
+  "P0-C1b": 1112,
+  "P0-C2a": 1108,
+  "P0-C2b": 1154,
+  "P0-C3a": 525,
+  "P0-C3b": 525,
+  "C1a-C1b": 896,
+  "C1a-C2a": 680,
+  "C1a-C2b": 1054,
+  "C1a-C3a": 985,
+  "C1a-C3b": 985,
+  "C1b-C2a": 971,
+  "C1b-C2b": 638,
+  "C1b-C3a": 1182,
+  "C1b-C3b": 1182,
+  "C2a-C2b": 899,
+  "C2a-C3a": 1218,
+  "C2a-C3b": 1218,
+  "C2b-C3a": 1255,
+  "C2b-C3b": 1255,
+  "C3a-C3b": 0
+ },
+ "constraints": {
+  "P0": {
+   "H1_inside_outline": true,
+   "H2_complete_assignment_no_overlap": true,
+   "H3_connected_areas": true,
+   "H4_area7_contains_entrance": true,
+   "H5_area7_serves_1_and_3": true,
+   "H6_areas_2_3_contiguous": true,
+   "H7_vehicle_routes_connected": true,
+   "H8_evacuation_8_to_entrance_without_crossing_production": true,
+   "H9_pedestrian_and_evacuation_routes_connected": true,
+   "feasible": true
+  },
+  "C1a": {
+   "H1_inside_outline": true,
+   "H2_complete_assignment_no_overlap": true,
+   "H3_connected_areas": true,
+   "H4_area7_contains_entrance": true,
+   "H5_area7_serves_1_and_3": true,
+   "H6_areas_2_3_contiguous": true,
+   "H7_vehicle_routes_connected": true,
+   "H8_evacuation_8_to_entrance_without_crossing_production": true,
+   "H9_pedestrian_and_evacuation_routes_connected": true,
+   "feasible": true
+  },
+  "C1b": {
+   "H1_inside_outline": true,
+   "H2_complete_assignment_no_overlap": true,
+   "H3_connected_areas": true,
+   "H4_area7_contains_entrance": false,
+   "H5_area7_serves_1_and_3": true,
+   "H6_areas_2_3_contiguous": true,
+   "H7_vehicle_routes_connected": false,
+   "H8_evacuation_8_to_entrance_without_crossing_production": false,
+   "H9_pedestrian_and_evacuation_routes_connected": false,
+   "feasible": false
+  },
+  "C2a": {
+   "H1_inside_outline": true,
+   "H2_complete_assignment_no_overlap": true,
+   "H3_connected_areas": true,
+   "H4_area7_contains_entrance": true,
+   "H5_area7_serves_1_and_3": true,
+   "H6_areas_2_3_contiguous": true,
+   "H7_vehicle_routes_connected": true,
+   "H8_evacuation_8_to_entrance_without_crossing_production": true,
+   "H9_pedestrian_and_evacuation_routes_connected": true,
+   "feasible": true
+  },
+  "C2b": {
+   "H1_inside_outline": true,
+   "H2_complete_assignment_no_overlap": true,
+   "H3_connected_areas": true,
+   "H4_area7_contains_entrance": true,
+   "H5_area7_serves_1_and_3": true,
+   "H6_areas_2_3_contiguous": true,
+   "H7_vehicle_routes_connected": true,
+   "H8_evacuation_8_to_entrance_without_crossing_production": true,
+   "H9_pedestrian_and_evacuation_routes_connected": true,
+   "feasible": true
+  },
+  "C3a": {
+   "H1_inside_outline": true,
+   "H2_complete_assignment_no_overlap": true,
+   "H3_connected_areas": true,
+   "H4_area7_contains_entrance": true,
+   "H5_area7_serves_1_and_3": true,
+   "H6_areas_2_3_contiguous": true,
+   "H7_vehicle_routes_connected": true,
+   "H8_evacuation_8_to_entrance_without_crossing_production": true,
+   "H9_pedestrian_and_evacuation_routes_connected": true,
+   "feasible": true
+  },
+  "C3b": {
+   "H1_inside_outline": true,
+   "H2_complete_assignment_no_overlap": true,
+   "H3_connected_areas": true,
+   "H4_area7_contains_entrance": true,
+   "H5_area7_serves_1_and_3": true,
+   "H6_areas_2_3_contiguous": true,
+   "H7_vehicle_routes_connected": true,
+   "H8_evacuation_8_to_entrance_without_crossing_production": true,
+   "H9_pedestrian_and_evacuation_routes_connected": true,
+   "feasible": true
+  }
+ },
+ "selection_order": [
+  "C2b",
+  "C3a",
+  "C3b",
+  "C2a",
+  "C1a"
+ ],
+ "manual_lpi_check_P0": {
+  "sumT": 22,
+  "sumTX": 4,
+  "Ifo": 18.181818181818183,
+  "sumR": 34,
+  "sumRX": 5,
+  "Ifs_orig": 14.705882352941176,
+  "Ifs_norm": 33.78378378378378,
+  "LPI_norm": 0.2598280098280098,
+  "matches_program": true
+ },
+ "run_time_s": 247.10505771636963,
+ "versions": {
+  "python": "3.14.10",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2"
+ }
+}

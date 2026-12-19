@@ -1,0 +1,10 @@
+indicator,key,P0,C2b,percent_change
+"LPI* (0-1, higher is better)",LPI_norm,0.259828,0.927518,257.0
+"A relationships satisfied (of 3)",A_satisfied,1.000000,3.000000,
+"Adjacent X relationships (of 2)",X_present,2.000000,0.000000,
+"Loader distance 1-2 (r.u.)",d_loader_1_2,67.071068,22.071068,-67.1
+"Distance entrance-loading area 3 (r.u.)",d_entrance_3,63.890873,60.177670,-5.8
+"Vehicle load-distance D-U (moves·r.u.)",LD_veh_DU,1130.667568,489.527958,-56.7
+"Pedestrian travel in the yard (moves·r.u.)",L7_ped,61.213203,0.000000,-100.0
+"Evacuation routes that cross the yard (of 4)",evac_routes_crossing_7,2.000000,0.000000,
+"Distance assembly point-entrance (r.u.)",d_8_entrance,31.819805,127.604076,301.0

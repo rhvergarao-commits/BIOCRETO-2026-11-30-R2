@@ -1,0 +1,3 @@
+__pycache__/
+*.pyc
+global_analysis/results/a2_chunks/

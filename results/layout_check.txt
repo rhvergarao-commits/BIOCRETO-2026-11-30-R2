@@ -1,0 +1,35 @@
+Check of the regenerated layouts against the results of the package
+
+P0: cells that differ from results/geometry_and_layouts.json = 0 of 1302
+C2b: cells that differ from results/geometry_and_layouts.json = 0 of 1302
+P0   LPI_norm                 script     0.259828  package     0.259828  equal
+P0   Ifo                      script    18.181818  package    18.181818  equal
+P0   Ifs_norm                 script    33.783784  package    33.783784  equal
+P0   A_satisfied              script     1.000000  package     1.000000  equal
+P0   X_present                script     2.000000  package     2.000000  equal
+P0   d_entrance_3             script    63.890873  package    63.890873  equal
+P0   d_loader_1_2             script    67.071068  package    67.071068  equal
+P0   LD_veh_DU                script  1130.667568  package  1130.667568  equal
+P0   LD_veh_DA                script   325.814755  package   325.814755  equal
+P0   LD_ped                   script   365.134560  package   365.134560  equal
+P0   L7_ped                   script    61.213203  package    61.213203  equal
+P0   evac_routes_crossing_7   script     2.000000  package     2.000000  equal
+P0   d_8_entrance             script    31.819805  package    31.819805  equal
+C2b  LPI_norm                 script     0.927518  package     0.927518  equal
+C2b  Ifo                      script    90.909091  package    90.909091  equal
+C2b  Ifs_norm                 script    94.594595  package    94.594595  equal
+C2b  A_satisfied              script     3.000000  package     3.000000  equal
+C2b  X_present                script     0.000000  package     0.000000  equal
+C2b  d_entrance_3             script    60.177670  package    60.177670  equal
+C2b  d_loader_1_2             script    22.071068  package    22.071068  equal
+C2b  LD_veh_DU                script   489.527958  package   489.527958  equal
+C2b  LD_veh_DA                script   224.675144  package   224.675144  equal
+C2b  LD_ped                   script   135.533009  package   135.533009  equal
+C2b  L7_ped                   script     0.000000  package     0.000000  equal
+C2b  evac_routes_crossing_7   script     0.000000  package     0.000000  equal
+C2b  d_8_entrance             script   127.604076  package   127.604076  equal
+
+Constraints H1-H9: P0 feasible; C2b feasible
+CORELAP placement order in C2b: 3 -> 2 -> 1 -> 4 -> 5 -> 8 -> 6 -> 7 (7 = residual space)
+
+RESULT: matches the package

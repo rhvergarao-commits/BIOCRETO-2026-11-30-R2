@@ -1,0 +1,131 @@
+{
+ "enumeration": {
+  "orders": 5040,
+  "feasible_orders": 3522,
+  "distinct_layouts": 2148,
+  "LPI_max": 0.9864864864864864,
+  "LPI_median": 0.8083538083538083,
+  "orders_reaching_max": 22,
+  "order_C2a": "2-3-1-4-5-8-6",
+  "order_C2b": "3-2-1-4-5-8-6",
+  "C2b_is_max": false,
+  "rank_C2b": 82,
+  "layouts_X0_A3": 160,
+  "ANC_feasible_orders": 24,
+  "ANC_distinct": 22,
+  "ANC_LPI_max": 0.578009828009828,
+  "C3_is_max_ANC": false
+ },
+ "pareto": {
+  "n_union": 5372,
+  "main": {
+   "objectives": [
+    "LPI_norm",
+    "LD_veh_DU",
+    "LD_ped",
+    "d_8_entrance"
+   ],
+   "n_front": 115,
+   "dominated_by": {
+    "P0": 273,
+    "C1a": 38,
+    "C2a": 21,
+    "C2b": 5,
+    "C3": 2
+   }
+  },
+  "nearest_edge": {
+   "objectives": [
+    "LPI_norm",
+    "LDF_DU",
+    "LD_ped",
+    "d_8_entrance"
+   ],
+   "n_front": 118,
+   "dominated_by": {
+    "P0": 336,
+    "C1a": 156,
+    "C2a": 16,
+    "C2b": 29,
+    "C3": 4
+   }
+  },
+  "LPI_LDveh": {
+   "objectives": [
+    "LPI_norm",
+    "LD_veh_DU"
+   ],
+   "n_front": 12,
+   "dominated_by": {
+    "P0": 3293,
+    "C1a": 73,
+    "C2a": 594,
+    "C2b": 5,
+    "C3": 3023
+   }
+  },
+  "C2e": {
+   "order": "4-2-5-3-6-8-1",
+   "family": "ENUM_RES",
+   "fingerprint": "2612f5d27458",
+   "LPI_norm": 0.966216216216216,
+   "Ifo": 100.0,
+   "Ifs_norm": 93.24324324324324,
+   "A_satisfied": 3.0,
+   "X_present": 0.0,
+   "LD_veh_DU": 463.492424049175,
+   "LDF_DU": 95.46693311223912,
+   "LD_ped": 97.17514421272202,
+   "L7_ped": 0.0,
+   "evac_routes_crossing_7": 0.0,
+   "d_8_entrance": 100.9619407771256
+  }
+ },
+ "size": [
+  {
+   "family": "ENUM_ANC",
+   "generated": 24,
+   "n_built": 24,
+   "n_feasible": 24,
+   "distinct_feasible": 22,
+   "X0": 2,
+   "A3": 0
+  },
+  {
+   "family": "ENUM_RES",
+   "generated": 5040,
+   "n_built": 3722,
+   "n_feasible": 3522,
+   "distinct_feasible": 2148,
+   "X0": 232,
+   "A3": 1375
+  },
+  {
+   "family": "RAND_ANC",
+   "generated": 1000,
+   "n_built": 1000,
+   "n_feasible": 1000,
+   "distinct_feasible": 1000,
+   "X0": 0,
+   "A3": 0
+  },
+  {
+   "family": "RAND_RES",
+   "generated": 3000,
+   "n_built": 2170,
+   "n_feasible": 1756,
+   "distinct_feasible": 1756,
+   "X0": 124,
+   "A3": 511
+  },
+  {
+   "family": "SAMP_BLK",
+   "generated": 3000,
+   "n_built": 2979,
+   "n_feasible": 474,
+   "distinct_feasible": 446,
+   "X0": 17,
+   "A3": 187
+  }
+ ]
+}

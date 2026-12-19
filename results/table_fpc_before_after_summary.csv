@@ -1,0 +1,15 @@
+activity,current,proposed_C2b,savings,change_pct
+Operation,24,24,0,0.0
+Transport,11,11,0,0.0
+Inspection,4,4,0,0.0
+Delay,0,0,0,
+Storage,1,1,0,0.0
+Total records,40,40,0,0.0
+Available distances D-U (m),477,259.8,217.2,-45.5
+Available distances D-A (m),261,189,72,-27.6
+Sum of durations T-U (s),8253,7623.5,629.5,-7.6
+Sum of durations T-A (s),5373,5226.5,146.5,-2.7
+Within-plant distance D-U (m),444,226.8,217.2,-48.9
+Within-plant distance D-A (m),228,156,72,-31.6
+Within-plant time T-U (s),5378,4748.5,629.5,-11.7
+Within-plant time T-A (s),2498,2351.5,146.5,-5.9
