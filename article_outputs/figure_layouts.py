@@ -269,7 +269,7 @@ def draw_plan(ax, lab, visible_areas=None, new_area=None, routes=None, labels=Tr
                     zorder=9, bbox=dict(boxstyle="circle,pad=0.15", fc="white", ec=BORDER, lw=0.5))
     ax.plot(*ACC, marker="*", ms=7.5 if size >= 6.5 else 6, color=TXT, mec="white", mew=0.5, zorder=10)
     if entrance_text:
-        ax.annotate("Entrance", xy=ACC, xytext=(ACC[0] - 3.5, ACC[1] + 11), fontsize=size - 1.2, color=TXT,
+        ax.annotate("Site gate", xy=ACC, xytext=(ACC[0] - 3.5, ACC[1] + 11), fontsize=size - 1.2, color=TXT,
                     ha="center", zorder=10, arrowprops=dict(arrowstyle="-", color=TXT2, lw=0.5, shrinkB=3),
                     path_effects=[pe.withStroke(linewidth=1.2, foreground="white")])
     if scale:
@@ -359,10 +359,10 @@ def draw_page_figure():
             ("A relationships (of 3)", "A_satisfied", "{:.0f}"),
             ("X relationships (of 2)", "X_present", "{:.0f}"),
             ("Loader 1–2 (r.u.)", "d_loader_1_2", "{:.1f}"),
-            ("Mixer entrance–3 (r.u.)", "d_entrance_3", "{:.1f}"),
+            ("Mixer site gate–3 (r.u.)", "d_entrance_3", "{:.1f}"),
             ("LDveh (moves·r.u.)", "LD_veh_DU", "{:.0f}"),
             ("Pedestrian travel in yard\n(moves·r.u.)", "L7_ped", "{:.1f}"),
-            ("Assembly point–\nentrance (r.u.)", "d_8_entrance", "{:.1f}")]
+            ("Assembly point–\nsite gate (r.u.)", "d_8_entrance", "{:.1f}")]
     x_a, x_b = x_right - 1.15, x_right
     y = H - 3.05
     text_cm(fig, x_tag, y, "Indicator", W, H, fontsize=6.9, fontweight="bold", color=TXT, va="bottom")
@@ -387,8 +387,8 @@ def draw_page_figure():
     # lower legend: areas (2 rows x 4) and lines
     area_legend(fig, 0.35, 1.2, columns=4, col_width=4.25, row_height=0.36, W=W, H=H)
     line_legend(fig, W / 2, 0.22, W, H,
-                ["Modeled material flow: aggregates 1→2 (loader, 14 moves) and concrete 3→entrance "
-                 "(mixer, 3 moves)", "Operational pedestrian route", "Entrance"], size=6.4)
+                ["Modeled material flow: aggregates 1→2 (loader, 14 moves) and concrete 3→site gate "
+                 "(mixer, 3 moves)", "Operational pedestrian route", "Site gate"], size=6.4)
     save(fig, "fig02_layouts_P0_C2b")
 
 

@@ -183,14 +183,14 @@ def panels():
     d["a"] = dict(
         title="(a) Material flow\nLDveh per order, D-U (moves·r.u.)",
         seg={c: [t12 * v(c, "d_loader_1_2"), t3 * v(c, "d_entrance_3")] for c in ROWS},
-        names=[f"Loader, stockpile→hoppers ({t12} moves)", f"Mixer, entrance↔loading ({t3} moves)"],
+        names=[f"Loader, stockpile→hoppers ({t12} moves)", f"Mixer, site gate↔loading ({t3} moves)"],
         total=lambda c: v(c, "LD_veh_DU"), fmt=lambda x: f"{x:.0f}", xmax=None, threshold=None,
         change=lambda: rel(v(CURRENT, "LD_veh_DU"), v(PROPOSED, "LD_veh_DU")))
     # (b) LPI* and its composition
     d["b"] = dict(
-        title=f"(b) Layout performance index LPI*\nα·Ifo + (1 − α)·Ifs*, α = {alpha:g}",
+        title=f"(b) Layout performance index LPI*\nα·$I_{{fo}}$ + (1 − α)·$I_{{fs}}$*, α = {alpha:g}",
         seg={c: [alpha * v(c, "Ifo") / 100, (1 - alpha) * v(c, "Ifs_norm") / 100] for c in ROWS},
-        names=["Flow, α·Ifo", "Closeness, (1 − α)·Ifs*"],
+        names=["Flow, α·$I_{fo}$", "Closeness, (1 − α)·$I_{fs}$*"],
         total=lambda c: v(c, "LPI_norm"), fmt=lambda x: f"{x:.3f}", xmax=1.0, threshold=None, slack=1.50,
         change=lambda: signed(v(PROPOSED, "LPI_norm") - v(CURRENT, "LPI_norm"), 3))
     # (c) pedestrian circulation: part of the travel that crosses the vehicle yard

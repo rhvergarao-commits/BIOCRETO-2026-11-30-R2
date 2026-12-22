@@ -108,7 +108,7 @@ def draw_flowchart():
     A = box(ax, X0, 0.04, X1, 0.90)
     put_lines(W / 2, 0.47, [[sans("Inputs: ", weight="bold"), mono("parameters_BIOCRETO.json", col=TXT)],
                             [sans("eight areas and shares, relationship matrix M0,")],
-                            [sans("outline and entrance, intensities $\\mathrm{T}_{ij}$, scales and weights")]], A)
+                            [sans("outline and site gate, intensities $\\mathrm{T}_{ij}$, scales, and weights")]], A)
     # --- B. Grid and baseline
     yb0, yb1 = 1.15, 1.83
     B1 = box(ax, X0, yb0, 3.95, yb1)
@@ -124,18 +124,18 @@ def draw_flowchart():
     F = box(ax, X0, yf0, X1, yf1, fc=LIGHT_BLUE, ec=BLUE, lw=0.8, r=0.10, z=1)
     arrow(ax, [((4.45 + X1) / 2, yb1), ((4.45 + X1) / 2, yf0)])
     for t in segments(ax, 0.20, yf0 + 0.22, [mono("corelap()"),
-                                             sans("  six variants: C1, C2 and C3; tie-break a or b",
+                                             sans("  six variants: C1, C2, and C3; tie-break a or b",
                                                   col=TXT2)]):
         chk.add(t, F)
     sx0, sx1 = 0.24, 6.86                     # step boxes
     xc = (sx0 + sx1) / 2
     steps = [
         (2.52, 3.12, "1", [[sans("Selection: ", weight="bold"), sans("highest TCR first; then, relationship")],
-                           [sans("A, E, I, O, U or X with the areas already placed")]]),
+                           [sans("A, E, I, O, U, or X with the areas already placed")]]),
         (3.32, 3.92, "2", [[sans("Placement: ", weight="bold"), sans("each adjacent free cell is a")],
                            [sans("seed; "), mono("grow()"), sans(" grows the footprint of the area")]]),
         (4.12, 4.72, "3", [[sans("Validity: ", weight="bold"), sans("the free space stays connected;")],
-                           [sans("in C2 and C3, entrance reserved, H5 and H6")]]),
+                           [sans("in C2 and C3, site gate reserved, H5, and H6")]]),
         (4.92, 5.52, "4", [[sans("Placing rating (PR): ", weight="bold"), sans("highest wins (tie-breaks:")],
                            [sans("boundary, perimeter, seed); footprint is fixed")]]),
     ]
@@ -174,7 +174,7 @@ def draw_flowchart():
     for gw, rows in zip(widths, [
         [[mono("routes()")], [sans("shortest paths")], [sans("(Dijkstra)")]],
         [[mono("constraints()")], [sans("H1 to H9:")], [sans("feasible?")]],
-        [[mono("evaluate()"), sans(" LPI*, A and X")], [mono("spatial_metrics()")],
+        [[mono("evaluate()"), sans(" LPI*, A, and X")], [mono("spatial_metrics()")],
          [sans("load–distance, L7")]],
     ]):
         bx = box(ax, gx0, yg0, gx0 + gw, yg1)
@@ -194,7 +194,7 @@ def draw_flowchart():
     gx3 = (G[2][0] + G[2][2]) / 2
     arrow(ax, [(gx3, yg1), (gx3, yh0)])
     put_lines(W / 2, (yh0 + yh1) / 2, [[sans("Outputs: ", weight="bold"), mono("results/", col=TXT),
-                                        sans(" (CSV and JSON), log and figures")],
+                                        sans(" (CSV and JSON), log, and figures")],
                                        [sans("sensitivity: 28 reconstructions and 180 scenarios", col=TXT2)]], Hc)
     chk.verify()
     save(fig, "fig01_program_flowchart")
